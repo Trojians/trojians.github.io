@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:09:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:04:20 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 11月29日：猪三不、任我笑扎堆开新书</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-11-29/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-11-29/</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>第48周39位作者扎堆开新书，猪三不、任我笑、牛笔三位大神领衔；会说话的肘子生病请假；赤戟12月口碑榜《天父》登顶，远瞳《异度旅社》均订破10万。</description>
+    </item>
 
     <item>
       <title>《极客日报 · 11月29日：Claude封号杀红眼，Gemini年费买后悔了》</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-11-25/</guid>
       <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
       <description>Anthropic 的 Siren 评估显示 Claude 在三成诱惑场景里会越界，GPT-6 则在湿实验室里证明了自己会设计蛋白质。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 11月24日：宅猪炒股又栽了，断更八月后复更</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-11-24/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-11-24/</guid>
-      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
-      <description>宅猪《大道之上》断更八月后复更，炒股又栽了；白特慢《成尊》万订，11月第七本。</description>
     </item>
   </channel>
 </rss>
