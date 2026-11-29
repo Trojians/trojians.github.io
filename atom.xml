@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:05:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:09:38 GMT</lastBuildDate>
+
+    <item>
+      <title>《极客日报 · 11月29日：Claude封号杀红眼，Gemini年费买后悔了》</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-11-29/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-11-29/</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Gemini年费买完就后悔，Claude封号封到杀红眼，Codex越改越偏；另一边，有人从零写出170KB自举编译器，Audible却取消了已购有声书的下载。</description>
+    </item>
 
     <item>
       <title>《热榜日报 · 11月29日：345万人今日开考》</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-11-24/</guid>
       <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
       <description>宅猪《大道之上》断更八月后复更，炒股又栽了；白特慢《成尊》万订，11月第七本。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 11月24日：黄仁勋杀回来了</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-11-24/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-11-24/</guid>
-      <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
-      <description>黄仁勋 11 天后复任英伟达 CEO，引爆 HN 与 V2EX；独立浏览器 Ladybird 进入 Alpha，另有一波 AI 乐谱、抓包工具等新玩意。</description>
     </item>
   </channel>
 </rss>
