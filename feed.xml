@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:04:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:02:24 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 11月30日：斗破2胎死腹中，土豆亲口揭开版权旧账</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-11-30/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-11-30/</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>天蚕土豆直播亲口说破《斗破苍穹2》胎死腹中的来龙去脉；另有十二本高分完本小说与两本诡异生存文，今晚一次补齐。</description>
+    </item>
 
     <item>
       <title>《极客日报 · 11月30日：AI写代码越快，人反而越无聊》</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-11-26/</guid>
       <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
       <description>OpenAI 宣称解开矩阵乘法指数之谜，42 州总检察长拦下 Character.AI 拍卖 2100 万用户私聊，Claude 小工具可装成桌面应用。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 11月25日：35亿播放，作者版权费不到40万</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-11-25/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-11-25/</guid>
-      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
-      <description>漫剧《三千庇护》35亿播放、原著作者版权费不到40万；狐尾的笔定下《旧域怪诞》2027年4月15日免费完结；另有赤戟年度盘点与六本重点推书。</description>
     </item>
   </channel>
 </rss>
