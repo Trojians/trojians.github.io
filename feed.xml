@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:04:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:01:52 GMT</lastBuildDate>
+
+    <item>
+      <title>《极客日报 · 12月1日：四年前一条推文，开启了AI时代》</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-01/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-01/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>四年前一条推文开启 AI 时代；V2EX 热议税前百万与闭源软件的未来，分享创造带来语音输入、日记与阅读新工具，HN 登顶的是 Rust 写的开源 Nvidia 驱动。</description>
+    </item>
 
     <item>
       <title>《热榜日报 · 12月1日：小米YU7 GT逆势涨价2万》</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-11-26/</guid>
       <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
       <description>狐尾的笔回归，承诺《旧域怪诞》后续 50 万字以上全部免费；姬叉《千秋契》拿下 11 月第 9 个万订，另有 15 部完结玄幻爽文盘点。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 11月26日：1Password 遭入侵，密码库没事</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-11-26/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-11-26/</guid>
-      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
-      <description>1Password 遭入侵但密码库无恙，AI 辅助开发让 BUG 越改越多，GPT-6.2 在代码高尔夫上赢了谷歌工程师。</description>
     </item>
   </channel>
 </rss>
