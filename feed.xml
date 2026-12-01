@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:01:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:04:27 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月1日：御兽文首登月票榜首</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-01/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-01/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>11月起点月票榜出炉，轻泉流响首登第一、御兽文头一次登顶；《全球死考》删戏风波上热搜；另有十本完结爽文与两本古代丧尸连载。</description>
+    </item>
 
     <item>
       <title>《极客日报 · 12月1日：四年前一条推文，开启了AI时代》</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-11-27/</guid>
       <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
       <description>FCC 批准 SpaceX 部署一百万颗 AI 卫星，英伟达暂停向东南亚四国发运服务器，GPT-6.2 Sol 接管 ChatGPT 聊天页。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 11月26日：狐尾的笔回来了，50万字后续全免费</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-11-26/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-11-26/</guid>
-      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
-      <description>狐尾的笔回归，承诺《旧域怪诞》后续 50 万字以上全部免费；姬叉《千秋契》拿下 11 月第 9 个万订，另有 15 部完结玄幻爽文盘点。</description>
     </item>
   </channel>
 </rss>
