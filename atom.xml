@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:04:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:06:14 GMT</lastBuildDate>
+
+    <item>
+      <title>热榜日报 · 12月2日：巴菲特96岁离世，股神谢幕</title>
+      <link>https://trojians.github.io/post/re-bang-ri-bao-12-02/</link>
+      <guid>https://trojians.github.io/post/re-bang-ri-bao-12-02/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>股神巴菲特96岁离世、巩俐首部剧集官宣、董宇辉9个月保质期蛋糕引争议、123云盘取消免费下载额度、黄仁勋国会闭门听证12小时。</description>
+    </item>
 
     <item>
       <title>AI 早报 · 12月2日：亚马逊万亿模型开源，OpenAI 为钱发愁</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ji-ke-ri-bao-11-27/</guid>
       <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
       <description>网传 Hysteria 多名贡献者被抓，Claude 之争再起，AI 让自托管重新变好玩。</description>
-    </item>
-
-    <item>
-      <title>热榜日报 · 11月27日：电视开机广告没了，U17小将8比0出线</title>
-      <link>https://trojians.github.io/post/re-bang-ri-bao-11-27/</link>
-      <guid>https://trojians.github.io/post/re-bang-ri-bao-11-27/</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <description>电视开机广告今起被禁，U17 国足 8 比 0 出线，男篮末节换人引争议，还有酒店拒客与海康威视 965 风波。</description>
     </item>
   </channel>
 </rss>
