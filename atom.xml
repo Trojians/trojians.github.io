@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 04:06:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:02:17 GMT</lastBuildDate>
+
+    <item>
+      <title>《极客日报 · 12月2日：DeepSeek 装系统输给了 Grok》</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-02/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-02/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>DeepSeek 装系统输给 Grok，亚马逊开源模型 Ergo 上线，V 站新玩意扎堆：NAS 播放器、纯 Go 编辑器齐登场。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月2日：巴菲特96岁离世，股神谢幕</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-11-27/</guid>
       <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
       <description>起点编辑部公开征集减少太监的方案，最高赞呼声是奖励坚持完本的“长跑者”；另有两本克系调查员小说与十本完结好书上榜。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 11月27日：Hysteria 贡献者传被抓，代理圈一夜变天</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-11-27/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-11-27/</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <description>网传 Hysteria 多名贡献者被抓，Claude 之争再起，AI 让自托管重新变好玩。</description>
     </item>
   </channel>
 </rss>
