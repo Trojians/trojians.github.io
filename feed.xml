@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:36:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:06:43 GMT</lastBuildDate>
+
+    <item>
+      <title>《极客日报 · 12月3日：NSA 敦促立即转向后量子密码》</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-03/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-03/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>NSA 敦促立即转向后量子密码，英伟达联手 SpaceX 把数据中心送上太空，另有公务员接私活被举报、谷歌老号退登锁死等 11 条极客热议。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月3日：股神谢幕，96岁的巴菲特走了</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-11-28/</guid>
       <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
       <description>今天网文圈好消息不少：狐尾的笔《道诡异仙》动画定档12月5日，起点11月万订已经冲到11本；书单这边，十五本完结好书加一本古言甜文，够看一阵子了。 今日要闻 狐尾的笔的封神作《道诡异仙》改编动画《火旺》正式定档，将于12月5日在腾讯视频独播。改编能不能还原出原著&quot;坐忘道&quot;的特质，要等开播才见分晓。狐</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 11月28日：黑五当心，热门购物站藏盗刷脚本</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-11-28/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-11-28/</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <description>黑五购物季撞上盗刷脚本曝光，AI 订阅到底值不值得年付成了今天 V2EX 最热的话题；另外，本机视频翻译、本地浏览记忆插件和 Win 直连 Mac 串流，独立开发者今天的手艺都挺实在。 一、V2EX 热议 《新用户黑五 Google AI Pro 优惠》（Google 节点 · 55 条回复）：黑五</description>
     </item>
   </channel>
 </rss>
