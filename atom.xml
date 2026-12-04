@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:04:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:03:16 GMT</lastBuildDate>
+
+    <item>
+      <title>《极客日报 · 12月4日：Cloudflare 2027 全面后量子化》</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-04/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-04/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Cloudflare 把全面后量子化提前到 2027 年，阿里云永封账号引热议，另有翻译扩展、Token 年鉴等新玩意。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月4日：黄仁勋被问“猫王还活着吗”</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-11-29/</guid>
       <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
       <description>第48周的起点格外热闹：猪三不、任我笑、牛笔三位大神同一周开新书，39位作者扎堆上线；与此同时，会说话的肘子生病请假的消息，让“作者的身体”又一次成了圈里最沉重的话题。 今日要闻 艾儿天空盘点了本周起点的新书情况：近40位作者开新书，其中大神三位、万订作者八位。猪三不新书《基因主宰》写基因进化题材，</description>
-    </item>
-
-    <item>
-      <title>《极客日报 · 11月29日：Claude封号杀红眼，Gemini年费买后悔了》</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-11-29/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-11-29/</guid>
-      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
-      <description>今天的极客圈被 AI 承包了：Gemini 年费买完就后悔，Claude 封号封到杀红眼，Codex 越改越偏；另一边，有人从零写了个 170KB 的自举编译器，还有人让一个 Agent 接管了家里所有电脑。 一、V2EX 热议 《买了 gemini pro 年会员，我后悔了。》 原帖（程序员 · </description>
     </item>
   </channel>
 </rss>
