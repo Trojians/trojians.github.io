@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:03:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:16:08 GMT</lastBuildDate>
+
+    <item>
+      <title>《书荒日报 · 12月4日：番茄爆款遭抄袭狙击》</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-04/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-04/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <description>番茄两本爆款同日卷入抄袭风波，傲无常开仙侠新书，柳岸花又明再添十万均订。</description>
+    </item>
 
     <item>
       <title>《极客日报 · 12月4日：Cloudflare 2027 全面后量子化》</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-11-30/</guid>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
       <description>今天 AI 圈一半好消息、一半官司：7080 亿参数大模型免费开源，OpenAI 与苹果法庭上互指偷机密。 1. 7080 亿参数大模型免费开源，MIT 协议随便商用 俄罗斯联邦储蓄银行 Sber 在 11 月 26 日发布了 GigaChat 4：总参数 7080 亿、每次激活 410 亿，上下文</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 11月29日：猪三不、任我笑扎堆开新书</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-11-29/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-11-29/</guid>
-      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
-      <description>第48周的起点格外热闹：猪三不、任我笑、牛笔三位大神同一周开新书，39位作者扎堆上线；与此同时，会说话的肘子生病请假的消息，让“作者的身体”又一次成了圈里最沉重的话题。 今日要闻 艾儿天空盘点了本周起点的新书情况：近40位作者开新书，其中大神三位、万订作者八位。猪三不新书《基因主宰》写基因进化题材，</description>
     </item>
   </channel>
 </rss>
