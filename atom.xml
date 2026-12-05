@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:14:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:05:35 GMT</lastBuildDate>
+
+    <item>
+      <title>《极客日报 · 12月5日：AI 重新发现了 NSA 十年前已知的攻击》</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-05/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-05/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>AI 重新发现 NSA 十年前已知的密码攻击；Gemini、Claude 订阅接连被封；旧 5K iMac 一根线变身外接显示器。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月5日：歼-35A当着记者镜头&quot;隐身消失&quot;</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-11-30/</guid>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
       <description>天蚕土豆在直播里亲口说破：《斗破苍穹2》的大纲早就写好了，却因为版权不在自己手里，阴差阳错胎死腹中。与此同时，十二本口碑完本小说与两本诡异生存文，给今晚的书荒一次补齐。 今日要闻 天蚕土豆最近在直播里聊起《斗破苍穹2》：大纲他早就准备好了，但版权不在自己手里，写不了。等起点那边找过来想谈续写时，他已</description>
-    </item>
-
-    <item>
-      <title>《极客日报 · 11月30日：AI写代码越快，人反而越无聊》</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-11-30/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-11-30/</guid>
-      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>今天的极客圈有点意思：AI 把代码写得越来越快，写代码的人却觉得越来越无聊；另一边，有人做了个纯离线的输入法、有人失业后做了个套圈游戏，还有人靠 Claude 发现了一颗矮行星候选体。 一、V2EX 热议 《个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。》（问与答 · 87 </description>
     </item>
   </channel>
 </rss>
