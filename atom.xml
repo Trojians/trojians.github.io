@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:18:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:03:41 GMT</lastBuildDate>
+
+    <item>
+      <title>《AI 早报 · 12月5日：OpenAI 备战 IPO 改口&quot;向钱看&quot;》</title>
+      <link>https://trojians.github.io/post/ai-zao-bao-12-05/</link>
+      <guid>https://trojians.github.io/post/ai-zao-bao-12-05/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>OpenAI 备战 IPO 改口「向钱看」，MiniMax M4 与阿里 Qwen4 同日开源加码，芯片走私账本也被摊开。</description>
+    </item>
 
     <item>
       <title>《书荒日报 · 12月4日：番茄爆款遭抄袭狙击》</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/re-bang-ri-bao-11-30/</guid>
       <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
       <description>今天的热搜一半仰望星空，一半柴米油盐：神舟二十三号平安回家，金价五天涨近50元，南方冬天居然要热到30℃。 1. 神舟二十三号平安回家 5时21分，神舟二十三号返回舱在东风着陆场成功着陆，三名航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，6时13分全部安全出舱。 三名航天员在轨驻留189天</description>
-    </item>
-
-    <item>
-      <title>AI 早报 · 11月30日：7080亿参数模型免费开源</title>
-      <link>https://trojians.github.io/post/ai-zao-bao-11-30/</link>
-      <guid>https://trojians.github.io/post/ai-zao-bao-11-30/</guid>
-      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>今天 AI 圈一半好消息、一半官司：7080 亿参数大模型免费开源，OpenAI 与苹果法庭上互指偷机密。 1. 7080 亿参数大模型免费开源，MIT 协议随便商用 俄罗斯联邦储蓄银行 Sber 在 11 月 26 日发布了 GigaChat 4：总参数 7080 亿、每次激活 410 亿，上下文</description>
     </item>
   </channel>
 </rss>
