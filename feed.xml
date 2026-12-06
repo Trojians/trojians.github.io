@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:20:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:06:44 GMT</lastBuildDate>
+
+    <item>
+      <title>《AI 早报 · 12月6日：AI 找到互联网密码的裂缝》</title>
+      <link>https://trojians.github.io/post/ai-zao-bao-12-06/</link>
+      <guid>https://trojians.github.io/post/ai-zao-bao-12-06/</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+      <description>OpenAI 与 Anthropic 联名披露未发布模型发现互联网密码学弱点，九家巨头力挺后量子迁移；英伟达迟交季报、内控被认定重大缺陷；千问开源 Qwen4-35B-A3B；YouTube 把纯 AI 音乐踢出订阅分成。</description>
+    </item>
 
     <item>
       <title>书荒日报 · 12月5日：雾外江山开新书，六号齐发</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/re-bang-ri-bao-12-01/</guid>
       <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
       <description>专列进京、车价逆势上调、充电宝又召回——今天的热搜，一半是大事，一半是钱包的事。 1. 金正恩乘专列访华，首次对中国进行国事访问 朝中社12月1日报道，朝鲜劳动党总书记、国务委员长金正恩应习近平主席邀请，于11月30日晚乘专列离开平壤，对中国进行国事访问。专列已于12月1日凌晨经丹东进入中国，预计下</description>
-    </item>
-
-    <item>
-      <title>AI 早报 · 12月1日：两大巨头同日踩刹车，Cursor 改名了</title>
-      <link>https://trojians.github.io/post/ai-zao-bao-12-01/</link>
-      <guid>https://trojians.github.io/post/ai-zao-bao-12-01/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
-      <description>今天 AI 圈的主题词是“慢下来”。Anthropic 与 OpenAI 同日表态，要给前沿模型踩一脚刹车；另一边，Cursor 换了新名字，Mistral 与 Ai2 各开源一款新模型。 1. 两大实验室同日“踩刹车” Anthropic 首席执行官达里奥·阿莫迪周一发表长文，提出五项立法原则：强</description>
     </item>
   </channel>
 </rss>
