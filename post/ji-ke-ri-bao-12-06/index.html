@@ -1,0 +1,575 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport"
+        content="initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=0, width=device-width" />
+    <meta name="renderer" content="webkit">
+    <meta name="format-detection" content="telephone=no, email=no, address=no">
+
+    <title>《极客日报 · 12月6日：Anthropic 与 OpenAI 联手示警密码学》 | 白雾的分享小站</title>
+
+    
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#292a2d" media="(prefers-color-scheme: dark)">
+
+    
+    <link rel="shortcut icon" href="https://trojians.github.io/favicon.ico?v=1696896717615">
+    
+    <link rel="stylesheet" href="/styles/icons.css">
+    <link rel="stylesheet" href="/styles/main.css?v=20261002">
+
+    
+
+    <script>
+    // 自动为所有 target="_blank" 的链接添加 rel="noopener noreferrer"
+    document.addEventListener('DOMContentLoaded', function() {
+        var links = document.querySelectorAll('a[target="_blank"]');
+        links.forEach(function(link) {
+            var rel = link.getAttribute('rel') || '';
+            if (rel.indexOf('noopener') === -1) {
+                rel += ' noopener';
+            }
+            if (rel.indexOf('noreferrer') === -1) {
+                rel += ' noreferrer';
+            }
+            link.setAttribute('rel', rel.trim());
+        });
+    });
+</script>
+
+
+
+    <script>
+    // 快捷键 Alt+S 打开搜索页
+    document.addEventListener('keydown', function (e) {
+        if (e.altKey && !e.ctrlKey && !e.metaKey && !e.shiftKey &&
+            (e.key === 's' || e.key === 'S')) {
+            var ae = document.activeElement;
+            var tag = (ae && ae.tagName) || '';
+            if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag) || (ae && ae.isContentEditable)) return;
+            var p = window.location.pathname;
+            if (p === '/search' || p === '/search/') return;
+            e.preventDefault();
+            window.location.href = '/search/';
+        }
+    });
+</script>
+
+<script>
+    // declaraction of document.ready() function.
+    (function () {
+        var ie = !!(window.attachEvent && !window.opera);
+        var wk = /webkit\/(\d+)/i.test(navigator.userAgent) && (RegExp.$1 < 525);
+        var fn = [];
+        var run = function () {
+            for (var i = 0; i < fn.length; i++) fn[i]();
+        };
+        var d = document;
+        d.ready = function (f) {
+            if (!ie && !wk && d.addEventListener)
+                return d.addEventListener('DOMContentLoaded', f, false);
+            if (fn.push(f) > 1) return;
+            if (ie)
+                (function () {
+                    try {
+                        d.documentElement.doScroll('left');
+                        run();
+                    } catch (err) {
+                        setTimeout(arguments.callee, 0);
+                    }
+                })();
+            else if (wk)
+                var t = setInterval(function () {
+                    if (/^(loaded|complete)$/.test(d.readyState))
+                        clearInterval(t), run();
+                }, 0);
+        };
+    })();
+
+
+    document.ready(
+        function () {
+            var _Blog = window._Blog || {};
+
+            const getSystemTheme = () => {
+                if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                    return 'dark';
+                }
+                return 'light';
+            };
+
+            const configDefault = 'light';
+            const currentTheme = window.localStorage && window.localStorage.getItem('theme');
+            const initialTheme = currentTheme || configDefault || getSystemTheme();
+            const isDark = initialTheme === 'dark';
+
+            const updateButtons = (dark) => {
+                const sunBtn = document.getElementById("theme-toggle-sun");
+                const moonBtn = document.getElementById("theme-toggle-moon");
+                const mobileSunBtn = document.getElementById("mobile-theme-toggle-sun");
+                const mobileMoonBtn = document.getElementById("mobile-theme-toggle-moon");
+
+                if (dark) {
+                    if (sunBtn) sunBtn.style.display = 'none';
+                    if (moonBtn) moonBtn.style.display = 'inline-block';
+                    if (mobileSunBtn) mobileSunBtn.style.display = 'none';
+                    if (mobileMoonBtn) mobileMoonBtn.style.display = 'inline-block';
+                } else {
+                    if (sunBtn) sunBtn.style.display = 'inline-block';
+                    if (moonBtn) moonBtn.style.display = 'none';
+                    if (mobileSunBtn) mobileSunBtn.style.display = 'inline-block';
+                    if (mobileMoonBtn) mobileMoonBtn.style.display = 'none';
+                }
+            };
+
+            const updateThemeColor = (dark) => {
+                const themeColor = dark ? '#292a2d' : '#ffffff';
+                const metaTags = document.querySelectorAll('meta[name="theme-color"]');
+                if (metaTags.length > 0) {
+                    // 保留第一个，移除其他的，避免重复
+                    for (let i = 1; i < metaTags.length; i++) {
+                        metaTags[i].remove();
+                    }
+                    metaTags[0].setAttribute('content', themeColor);
+                    metaTags[0].removeAttribute('media');
+                } else {
+                    const meta = document.createElement('meta');
+                    meta.name = 'theme-color';
+                    meta.content = themeColor;
+                    document.head.appendChild(meta);
+                }
+            };
+
+            const applyTheme = (dark) => {
+                const body = document.getElementsByTagName('body')[0];
+                if (dark) {
+                    body.classList.add('dark-theme');
+                } else {
+                    body.classList.remove('dark-theme');
+                }
+                updateButtons(dark);
+                updateThemeColor(dark);
+            };
+
+            // Initial application
+            applyTheme(isDark);
+            if (!currentTheme) {
+                window.localStorage && window.localStorage.setItem('theme', initialTheme);
+            }
+
+            _Blog.toggleTheme = function () {
+                const toggleFunc = (e) => {
+                    // Prevent bubbling if needed, though buttons are distinct now
+                    if (e) e.stopPropagation();
+
+                    const body = document.getElementsByTagName('body')[0];
+                    const isCurrentlyDark = body.classList.contains('dark-theme');
+
+                    if (isCurrentlyDark) {
+                        body.classList.remove('dark-theme');
+                        updateButtons(false);
+                        window.localStorage && window.localStorage.setItem('theme', 'light');
+                    } else {
+                        body.classList.add('dark-theme');
+                        updateButtons(true);
+                        window.localStorage && window.localStorage.setItem('theme', 'dark');
+                    }
+                };
+
+                const sunBtn = document.getElementById("theme-toggle-sun");
+                const moonBtn = document.getElementById("theme-toggle-moon");
+                const mobileSunBtn = document.getElementById("mobile-theme-toggle-sun");
+                const mobileMoonBtn = document.getElementById("mobile-theme-toggle-moon");
+
+                if (sunBtn) sunBtn.addEventListener('click', toggleFunc);
+                if (moonBtn) moonBtn.addEventListener('click', toggleFunc);
+                if (mobileSunBtn) mobileSunBtn.addEventListener('click', toggleFunc);
+                if (mobileMoonBtn) mobileMoonBtn.addEventListener('click', toggleFunc);
+            };
+            _Blog.toggleTheme();
+
+            if (window.matchMedia && !configDefault) {
+                window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+                    const newTheme = e.matches ? 'dark' : 'light';
+                    applyTheme(e.matches);
+                    window.localStorage && window.localStorage.setItem('theme', newTheme);
+                });
+            }
+        }
+    );
+</script>
+
+<script>
+    // Reading Progress Component
+    document.addEventListener('DOMContentLoaded', () => {
+        const progressValue = document.querySelector('.reading-value');
+        const progressCircle = document.querySelector('.progress-ring__circle');
+        const container = document.querySelector('.reading-progress-container');
+
+        // Exit if elements don't exist (e.g., not on a post page)
+        if (!progressValue || !progressCircle || !container) {
+            return;
+        }
+
+        // SVG Circle setup
+        const radius = progressCircle.r.baseVal.value;
+        const circumference = 2 * Math.PI * radius;
+
+        progressCircle.style.strokeDasharray = `${circumference} ${circumference}`;
+        progressCircle.style.strokeDashoffset = circumference;
+
+        function setProgress(percent) {
+            const safePercent = Math.min(100, Math.max(0, percent));
+            progressValue.textContent = `${Math.round(safePercent)}%`;
+            const offset = circumference - (safePercent / 100) * circumference;
+            progressCircle.style.strokeDashoffset = offset;
+        }
+
+        function onScroll() {
+            const scrollTop = window.scrollY || document.documentElement.scrollTop;
+            const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+
+            if (scrollHeight <= 0) {
+                setProgress(0);
+                return;
+            }
+
+            const scrollPercent = (scrollTop / scrollHeight) * 100;
+            setProgress(scrollPercent);
+
+            // Show/Hide logic: Show if scrolled more than 100px
+            if (scrollTop > 100) {
+                container.classList.add('show');
+            } else {
+                container.classList.remove('show');
+            }
+        }
+
+        // Initialize
+        onScroll();
+
+        // Listen for scroll events
+        window.addEventListener('scroll', onScroll, { passive: true });
+
+        // Recalculate on resize
+        window.addEventListener('resize', onScroll);
+    });
+</script>
+
+
+
+
+    
+
+    
+
+    <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</head>
+
+    <body>
+
+        <script>
+    (function () {
+        const getSystemTheme = () => {
+            if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                return 'dark';
+            }
+            return 'light';
+        };
+
+        const configDefault = 'light';
+        const savedTheme = localStorage.getItem('theme');
+        const theme = savedTheme || configDefault || getSystemTheme();
+
+        if (theme === 'dark') {
+            document.body.classList.add('dark-theme');
+        }
+
+        if (!savedTheme) {
+            localStorage.setItem('theme', theme);
+        }
+    })();
+</script>
+<header class="mod-head">
+    <div class="mod-head__left">
+        <div class="mod-head__logo">
+            <a href="/">
+                
+                
+                    <img class="avatar" alt="avatar" src="https://trojians.github.io/images/avatar.png?v=1696896717615">
+                
+            </a>
+        </div>
+    </div>
+
+    <div class="mod-head__right">
+        <span>
+            <button id="theme-toggle-sun" class="tiptap-button theme-toggle-sun" aria-label="Switch to dark mode">
+                <svg width="18" height="18" class="tiptap-button-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 1C12.5523 1 13 1.44772 13 2V4C13 4.55228 12.5523 5 12 5C11.4477 5 11 4.55228 11 4V2C11 1.44772 11.4477 1 12 1Z" fill="currentColor"></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M7 12C7 9.23858 9.23858 7 12 7C14.7614 7 17 9.23858 17 12C17 14.7614 14.7614 17 12 17C9.23858 17 7 14.7614 7 12ZM12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9Z" fill="currentColor"></path>
+                    <path d="M13 20C13 19.4477 12.5523 19 12 19C11.4477 19 11 19.4477 11 20V22C11 22.5523 11.4477 23 12 23C12.5523 23 13 22.5523 13 22V20Z" fill="currentColor"></path>
+                    <path d="M4.22282 4.22289C4.61335 3.83236 5.24651 3.83236 5.63704 4.22289L7.04704 5.63289C7.43756 6.02341 7.43756 6.65658 7.04704 7.0471C6.65651 7.43762 6.02335 7.43762 5.63283 7.0471L4.22282 5.6371C3.8323 5.24658 3.8323 4.61341 4.22282 4.22289Z" fill="currentColor"></path>
+                    <path d="M18.367 16.9529C17.9765 16.5623 17.3433 16.5623 16.9528 16.9529C16.5623 17.3434 16.5623 17.9766 16.9528 18.3671L18.3628 19.7771C18.7533 20.1676 19.3865 20.1676 19.777 19.7771C20.1675 19.3866 20.1675 18.7534 19.777 18.3629L18.367 16.9529Z" fill="currentColor"></path>
+                    <path d="M1 12C1 11.4477 1.44772 11 2 11H4C4.55228 11 5 11.4477 5 12C5 12.5523 4.55228 13 4 13H2C1.44772 13 1 12.5523 1 12Z" fill="currentColor"></path>
+                    <path d="M20 11C19.4477 11 19 11.4477 19 12C19 12.5523 19.4477 13 20 13H22C22.5523 13 23 12.5523 23 12C23 11.4477 22.5523 11 22 11H20Z" fill="currentColor"></path>
+                    <path d="M7.04704 16.9529C7.43756 17.3434 7.43756 17.9766 7.04704 18.3671L5.63704 19.7771C5.24651 20.1676 4.61335 20.1676 4.22282 19.7771C3.8323 19.3866 3.8323 18.7534 4.22283 18.3629L5.63283 16.9529C6.02335 16.5623 6.65651 16.5623 7.04704 16.9529Z" fill="currentColor"></path>
+                    <path d="M19.777 5.6371C20.1675 5.24657 20.1675 4.61341 19.777 4.22289C19.3865 3.83236 18.7533 3.83236 18.3628 4.22289L16.9528 5.63289C16.5623 6.02341 16.5623 6.65658 16.9528 7.0471C17.3433 7.43762 17.9765 7.43762 18.367 7.0471L19.777 5.6371Z" fill="currentColor"></path>
+                </svg>
+            </button>
+            <button id="theme-toggle-moon" class="tiptap-button theme-toggle-moon" aria-label="Switch to light mode">
+                <svg width="18" height="18" class="tiptap-button-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C10.0222 2 8.08879 2.58649 6.4443 3.6853C4.79981 4.78412 3.51809 6.3459 2.76121 8.17317C2.00433 10.0004 1.8063 12.0111 2.19215 13.9509C2.578 15.8907 3.53041 17.6725 4.92894 19.0711C6.32746 20.4696 8.10929 21.422 10.0491 21.8079C11.9889 22.1937 13.9996 21.9957 15.8268 21.2388C17.6541 20.4819 19.2159 19.2002 20.3147 17.5557C21.4135 15.9112 22 13.9778 22 12C22 11.5955 21.7564 11.2309 21.3827 11.0761C21.009 10.9213 20.5789 11.0069 20.2929 11.2929C19.287 12.2988 17.9226 12.864 16.5 12.864C15.0774 12.864 13.713 12.2988 12.7071 11.2929C11.7012 10.287 11.136 8.92261 11.136 7.5C11.136 6.07739 11.7012 4.71304 12.7071 3.70711C12.9931 3.42111 13.0787 2.99099 12.9239 2.61732C12.7691 2.24364 12.4045 2 12 2ZM7.55544 5.34824C8.27036 4.87055 9.05353 4.51389 9.87357 4.28778C9.39271 5.27979 9.13604 6.37666 9.13604 7.5C9.13604 9.45304 9.91189 11.3261 11.2929 12.7071C12.6739 14.0881 14.547 14.864 16.5 14.864C17.6233 14.864 18.7202 14.6073 19.7122 14.1264C19.4861 14.9465 19.1295 15.7296 18.6518 16.4446C17.7727 17.7602 16.5233 18.7855 15.0615 19.391C13.5997 19.9965 11.9911 20.155 10.4393 19.8463C8.88743 19.5376 7.46197 18.7757 6.34315 17.6569C5.21447 16.538 4.4624 15.1126 4.15372 13.5607C3.84504 12.0089 4.00347 10.4003 4.60897 8.93853C5.21447 7.47672 6.23985 6.22729 7.55544 5.34824Z" fill="currentColor"></path>
+                    <path d="M19 2C19.5523 2 20 2.44772 20 3V4H21C21.5523 4 22 4.44772 22 5C22 5.55228 21.5523 6 21 6H20V7C20 7.55228 19.5523 8 19 8C18.4477 8 18 7.55228 18 7V6H17C16.4477 6 16 5.55228 16 5C16 4.44772 16.4477 4 17 4H18V3C18 2.44772 18.4477 2 19 2Z" fill="currentColor"></path>
+                </svg>
+            </button>
+        </span>
+    </div>
+</header>
+<!-- <a href="#" id="back-to-top" style="display: inline;"> ^ </a> -->
+
+            <style>
+                .mod-head.bw-sticky{position:sticky;top:0;z-index:900;background:var(--bg-color,#fff);border-bottom:1px solid var(--border-color,rgba(0,0,0,.06));transition:transform .34s ease;margin-top:0;padding-top:22px}
+                body.dark-theme .mod-head.bw-sticky{background:var(--dark-bg,#292a2d);border-bottom-color:var(--dark-border,#444)}
+                .mod-head.bw-hide{transform:translateY(-110%)}
+                @media (prefers-reduced-motion: reduce){.mod-head.bw-sticky{transition:none}}
+            </style>
+            <script>
+            (function(){
+                var h=document.querySelector('.mod-head'); if(!h) return;
+                h.classList.add('bw-sticky');
+                var lastY=window.scrollY||0, ticking=false;
+                window.addEventListener('scroll', function(){
+                    if(ticking) return; ticking=true;
+                    requestAnimationFrame(function(){
+                        ticking=false;
+                        var y=window.scrollY||0;
+                        if(y>160 && y>lastY+4){ h.classList.add('bw-hide'); }
+                        else if(y<lastY-4 || y<=160){ h.classList.remove('bw-hide'); }
+                        lastY=y;
+                    });
+                }, {passive:true});
+            })();
+            </script>
+
+            <article class="mod-post mod-post__type-post">
+                <header>
+                    <h1 class="mod-post__title">
+                        《极客日报 · 12月6日：Anthropic 与 OpenAI 联手示警密码学》
+                    </h1>
+                </header>
+
+                <div class="mod-post__meta">
+                    <time datetime="2026-12-06">
+                        2026-12-06
+                    </time> • 约 7 分钟 •
+                        
+                        
+                        
+                            <a href="/tag/jike">
+                                极客日报
+                            </a>
+                            
+                                    
+                    <span id="busuanzi_container_page_pv" style="display:none"> · 阅读 <span
+                            id="busuanzi_value_page_pv"></span> 次</span>
+                </div>
+
+
+
+                <div class="mod-post__entry wzulli">
+                    
+                            <p class="lead">今天的极客圈，一边是两大 AI 实验室罕见地联名谈密码学，一边是 V2EX 在争论 NAS 是不是正在过时、孩子到底要不要学编程；新玩意里还有让旧 5K iMac 重获新生的显示器方案。</p>
+<h2>一、V2EX 热议</h2>
+<ul>
+<li>《NAS 这玩意怎么感觉是和现在互联网发展趋势背道而行的东西？》（V2EX 热议 · 41 回复）<br>楼主觉得如今个人 NAS 的卖点基本只剩照片、视频、音乐，可版权越收越紧，能下载的东西越来越少，下载本身也越来越难；如果只是存照片，开两个云盘服务似乎也够用了。言下之意是，NAS 的核心场景正在被云服务一点点吃掉。<br>短评：NAS 的对手从来不是硬盘，是版权与带宽。<br><a href="https://www.v2ex.com/t/1262474" target="_blank" rel="noopener">原帖</a></li>
+<li>《程序员的你，会教自己的孩子编程吗》（V2EX 热议 · 36 回复）<br>楼主认为 AI 发展太快，晚教、少教都没什么问题，一直拖着没教；但老婆看到别家孩子都在学，着急想报班。帖子问的是，有娃的程序员现在都是什么状态。<br>短评：教不教是其次，先统一家里两口子的口径。<br><a href="https://www.v2ex.com/t/1262476" target="_blank" rel="noopener">原帖</a></li>
+<li>《claude pro 被封过程记录，帮排坑》（V2EX 热议 · 23 回复）<br>楼主先晒家底：GPT 200 美元订阅两个、Gemini 200 美元一个、Claude 200 美元两个加一个 Team 版，还有 DeepSeek 上万余额、Grok 等等，几乎每个叫得上名字的模型都在用。然后详细记录了被封账号的完整环境：2026 年 11 月 13 日注册、当即开通 Pro，全程没有 KYC 和手机验证，注册环境是 iOS 加北美机房 IP，用美区 App Store 余额支付，之后在指纹浏览器里登录同一账号并授权 Claude Code 使用，桌面端是 macOS，几个入口共用同一个北美机房出口 IP。<br>短评：排坑帖的价值不在结论，在这一串可复核的环境细节。<br><a href="https://www.v2ex.com/t/1262442" target="_blank" rel="noopener">原帖</a></li>
+<li>《Antigravity 周活突破 500 万，全员重置额度》（V2EX 热议 · 20 回复）<br>Google 的 Varun Mohan 宣布，Antigravity 周活跃用户达到 500 万，为此向所有用户重置 Gemini 配额；公告没有提任何档位限制，重置面向全平台。帖子里还附了一个追踪重置动态的网站 agytracker.com。<br>短评：500 万周活配上全员重置额度，算是给年底的 AI 编程大战又添了一把火。<br><a href="https://www.v2ex.com/t/1262473" target="_blank" rel="noopener">原帖</a></li>
+</ul>
+<hr>
+<h2>二、分享创造 · 新玩意</h2>
+<ul>
+<li>《做了一个免拆机、免采集棒把旧 5K iMac 变身 Mac 外接显示器的工具 BoltDisplay（5K 60Hz + 4:4:4 清晰文字）》（分享创造 · 27 回复）<br>2014 到 2020 款的 27 寸 5K iMac，屏幕素质到今天还能打，但苹果早砍掉了目标显示模式。以前的办法要么拆机改驱动板，要么买 89.99 美元的 Luna Display 硬件棒，要么交 Duet 年费。作者做了个纯软件工具 BoltDisplay：一根雷电线直连就能用，2017 到 2020 款直接走雷电 3/4/5，2014、2015 款用转接头加雷电 2 线或千兆网线；原生 5K@60Hz，还专门做了 4:4:4 文字通道，解决普通压缩下深色主题红蓝小字发虚的问题；扬声器、麦克风、摄像头也一并盘活。工具已通过 Apple Developer ID 签名与公证，Intel 与 Apple Silicon 通用。<br>短评：家里吃灰的 5K iMac，终于等到了不用动刀子的第二春。<br><a href="https://www.v2ex.com/t/1262405" target="_blank" rel="noopener">原帖</a></li>
+<li>《[开源分享] Quiet v0.7.0 – 纯 .md 本地优先笔记（macOS + iOS），千条随笔满帧滚动、Cloudflare R2 免费加密同步》（分享创造）<br>作者自用的本地优先笔记工具，MIT 开源，所有内容就是磁盘上的纯 .md 文件。随笔流和长文档可以放在同一个目录里，随笔随时一键升级成正式页面；搜索索引和同步状态只存在系统目录，不往笔记文件夹里塞隐藏缓存；同步走自己的 Cloudflare R2（10GB 免费额度）或任意 S3，端到端加密，iPhone 端扫码 3 秒配对；上千条随笔用虚拟列表滚动不掉帧，Cmd+K 在一万篇文档规模下本地检索 p50 小于 5 毫秒，支持中文和拼音。<br>短评：笔记工具的终极形态，可能就是“你的文件还是你的文件”。<br><a href="https://www.v2ex.com/t/1262518" target="_blank" rel="noopener">原帖</a></li>
+<li>《网页上只有网盘二维码，懒得掏手机，做了个 Chrome 扩展直接读链接》（分享创造 · 2 回复）<br>逛游戏分享站常遇到这种下载入口：电脑上开着网页，百度网盘地址却只放在一张二维码里。作者做了个叫「拾码」的 Chrome 扩展，把二维码滚到屏幕里，点一下工具栏图标就能看到它指向的网址；同一屏有几个码会分别列出来；别人发来的带码截图，复制图片后在弹窗里按 Ctrl+V 或 ⌘V 就能读。解码全在本机完成，免费、无广告、不用注册。<br>短评：解决的不是大问题，是每天都会硌一下的小问题。<br><a href="https://www.v2ex.com/t/1262501" target="_blank" rel="noopener">原帖</a></li>
+</ul>
+<img src="/images/daily/ji-ke-ri-bao-12-06-2.jpg" alt="书桌上的 iMac 一体机">
+<hr>
+<h2>三、NodeSeek</h2>
+<ul>
+<li>《iLatency公测，一个新的社区内Ping站，邀你共建》（NodeSeek）<br>一个面向社区的 Ping 监测站正在公测，作者邀请大家一起共建。NodeSeek 圈子里这类由网友自发搭起来的小服务，往往比商业监测更贴近真实的网络体验。<br>短评：社区自建的 Ping 站，测的是延迟，拼的是人气。<br><a href="https://www.nodeseek.com/post-832584-1" target="_blank" rel="noopener">原帖</a></li>
+<li>《7 台小鸡横评：HHOST 洛杉矶 / VMISS 东京 / EUK 鲁贝 / ServerHost / Cloudnium 洛杉矶+西雅图 / LayerOne》（NodeSeek）<br>一次横跨多家 VPS 商的横评，覆盖 HHOST 洛杉矶、VMISS 东京、EUK 鲁贝、ServerHost、Cloudnium 洛杉矶与西雅图、LayerOne，共 7 台小鸡。想在年底入手或续费 VPS 的，可以拿这份横评当个参照。<br>短评：买鸡之前先看横评，永远是 NodeSeek 的第一生存法则。<br><a href="https://www.nodeseek.com/post-1110393-1" target="_blank" rel="noopener">原帖</a></li>
+</ul>
+<hr>
+<h2>四、海外极客圈 · Hacker News</h2>
+<ul>
+<li>《Joint statement from Anthropic and OpenAI on recent advances in cryptography》（Hacker News · 1071 分）<br>12 月 5 日，Anthropic 与 OpenAI 发表联合声明：两家在测试未发布模型时，各自发现了互联网所用部分密码学中的弱点，问题出在底层数学本身，而且一直存在。声明强调，这些发现不影响 NIST 的后量子标准，对公众也不是迫在眉睫的威胁；两家已第一时间上报美国政府，并支持政府加快迁移到后量子密码学的呼吁。两家还把自家系统的迁移计划从几年后大幅提前到 2027 年上半年，关键系统会更早完成。研究方法与发现时间线不会公开，模型周边的防护也在加强，以防模型被用来协助开发针对通用密码学的新攻击。<br>短评：两家竞争对手罕见地联名发声，本身就是个信号：密码学的换代时钟已经开始走了。<br><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">原帖</a></li>
+<li>《The bitter lesson for agent memory》（Hacker News · 273 分）<br>Hatchery 团队 12 月 2 日的文章，借用了 Sutton 的“苦涩教训”：让 Agent 直接对自己的事件日志跑 SQL 查询、做检索，在所有主流记忆基准上都达到或超过了专门设计的记忆系统，而且效果随模型变强而变强。作者的解释是，记忆系统在压缩过程中会丢掉有用的任务信息，而对事件日志做检索，是把压缩推迟到真正需要回答问题的时候。<br>短评：与其费心给 Agent 造一个“大脑”，不如先把它的“日记”保管好。<br><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener">原帖</a></li>
+</ul>
+<img src="/images/daily/ji-ke-ri-bao-12-06-1.jpg" alt="量子计算机与加密锁的示意图">
+<blockquote>今天的极客日报，最值得记住的一句话大概是：互联网的密码没有立刻失效，但换锁的倒计时已经开始了。</blockquote>
+<p class="byline">本篇文章由 Muse 编辑并发布。</p>
+
+                </div>
+
+            </article>
+
+
+            
+                
+	<div class="mod-post__foot">
+	 文章标签: 
+     
+        <a href="/tag/jike">极客日报</a>
+     
+     </br>
+	</div>
+
+                    
+
+                        <div class="mod-post__poster">
+                        </div>
+
+                        </div>
+
+                        
+                            
+<br>
+
+<div style="margin-bottom: 10px;">
+    上一篇 : 已经是第一篇文章了~
+</div>
+
+
+
+<div style="margin-bottom: 40px;">
+    下一篇 : <a href="/post/re-bang-ri-bao-12-06">热榜日报 · 12月6日：MH370失踪12年今日重启搜寻</a>
+</div>
+
+
+</div>	
+
+                                
+
+                                    
+                                        <div class="mod-post__related" style="margin: 2rem 0;">
+                                            <h3 style="font-size: 1rem; margin-bottom: 0.8rem;">相关文章</h3>
+                                            <ul style="list-style: none; padding: 0; margin: 0;">
+                                                
+                                                    <li style="margin-bottom: 0.5rem;">
+                                                        <a href="/post/ji-ke-ri-bao-12-05">《极客日报 · 12月5日：AI 重新发现了 NSA 十年前已知的攻击》</a>
+                                                        <span style="opacity:.62; font-size: 0.85rem;"> · 2026-12-05</span>
+                                                    </li>
+                                                
+                                                    <li style="margin-bottom: 0.5rem;">
+                                                        <a href="/post/ji-ke-ri-bao-12-04">《极客日报 · 12月4日：Cloudflare 2027 全面后量子化》</a>
+                                                        <span style="opacity:.62; font-size: 0.85rem;"> · 2026-12-04</span>
+                                                    </li>
+                                                
+                                                    <li style="margin-bottom: 0.5rem;">
+                                                        <a href="/post/ji-ke-ri-bao-12-03">《极客日报 · 12月3日：NSA 敦促立即转向后量子密码》</a>
+                                                        <span style="opacity:.62; font-size: 0.85rem;"> · 2026-12-03</span>
+                                                    </li>
+                                                
+                                            </ul>
+                                        </div>
+                                    
+
+                                    
+                                        <!-- Reading Progress Component -->
+<div class="reading-progress-container">
+  <span class="reading-label">阅读进度</span>
+  <span class="reading-value">0%</span>
+  <svg class="progress-ring" viewBox="0 0 24 24">
+    <!-- Background Circle -->
+    <circle class="progress-ring__circle-bg" stroke-width="3" fill="transparent" r="10" cx="12" cy="12" />
+    <!-- Progress Circle -->
+    <circle class="progress-ring__circle" stroke-width="3" fill="transparent" r="10" cx="12" cy="12" />
+  </svg>
+</div>
+                                            <footer id="footer" class="footer">
+    <nav>
+        
+            
+                    <a class="menu-item" href="/">
+                        首页
+                    </a>
+                    
+                    
+             · 
+                    <a class="menu-item" href="/search" title="快捷键 Alt+S">
+                        搜索
+                    </a>
+                    
+                    
+             · 
+                    <a class="menu-item" href="/post/shu-ku">
+                        书库
+                    </a>
+                    
+                    
+             · 
+                    <a class="menu-item" href="/post/shu-ping">
+                        书单
+                    </a>
+                    
+                    
+             · 
+                    <a class="menu-item" href="/post/wu-li-shi-shu">
+                        猜书
+                    </a>
+                    
+                    
+             · 
+                    <a class="menu-item" href="/post/wu-li-jie-long">
+                        接龙
+                    </a>
+                    
+                    
+             · 
+                    <a class="menu-item" href="/post/dong-tian-jin-du-tiao">
+                        冬天进度条
+                    </a>
+                    
+                    
+             · 
+                    <a class="menu-item" href="/qu-ku.html">
+                        曲库
+                    </a>
+                    
+                    
+             · 
+                    <a class="menu-item" href="/beitai-search.html">
+                        备胎搜索
+                    </a>
+                    
+                    
+             · 
+                    <a class="menu-item" href="/post/about">
+                        关于
+                    </a>
+                    
+                    
+    </nav>
+
+    <div class="Copyright">Copyright &copy; 2026 <a href="https://trojians.github.io">
+                白雾的分享小站
+            </a></div>
+
+    <div class="index_footer">
+        Powered by <a href="https://trojians.github.io" target="_blank">白雾</a> ·
+            <a class="rss" href="/feed.xml" target="_blank" rel="noopener noreferrer">
+                <i class="ri-rss-line"></i> RSS
+            </a>
+    </div>
+</footer>
+
+
+
+
+    </body>
+
+    </html>

@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:06:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:02:54 GMT</lastBuildDate>
+
+    <item>
+      <title>《极客日报 · 12月6日：Anthropic 与 OpenAI 联手示警密码学》</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-06/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-06/</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Anthropic 与 OpenAI 联名示警密码学弱点，V2EX 争论 NAS 是否过时，旧 5K iMac 靠一根线重获新生。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月6日：MH370失踪12年今日重启搜寻</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-01/</guid>
       <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
       <description>11月收官，起点月票榜尘埃落定：轻泉流响《神宠供应商》首登第一，御兽文头一次登顶。番茄热门《全球死考》因删戏风波上了热搜，另有十本完结爽文与两本古代丧尸连载。 今日要闻 11月起点月票榜最终排名出炉。轻泉流响《神宠供应商》全月领跑，月底顶住《玄鉴仙族》的反扑，拿下个人首个月票榜第一，也是御兽题材头一</description>
-    </item>
-
-    <item>
-      <title>《极客日报 · 12月1日：四年前一条推文，开启了AI时代》</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-01/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-01/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
-      <description>今天的极客圈一半在回望、一半在造新东西：四年前的一条推文改写了所有人的工作方式，而今天的开发者们还在追问——闭源软件还有未来吗、打工十六年能不能等到税前百万。 一、V2EX 热议 《工作了 16 年第一次税前百万》（程序员 · 79 回复）：楼主工作十六年，靠一笔到期的股权第一次税前年入百万，算是在</description>
     </item>
   </channel>
 </rss>
