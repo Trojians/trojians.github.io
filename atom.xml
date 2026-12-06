@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 08:02:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:14:06 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月6日：43位作者齐开新书，赤戟12月书单出炉</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-06/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-06/</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本周起点43位作者齐开新书，赤戟12月养肥书单出炉，六部网文入藏大英图书馆。</description>
+    </item>
 
     <item>
       <title>《极客日报 · 12月6日：Anthropic 与 OpenAI 联手示警密码学》</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-02/</guid>
       <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
       <description>亚马逊甩出万亿参数开源模型，英伟达和 SpaceX 把算力搬上了天；另一边，OpenAI 为钱发愁，Character.AI 把 2100 万用户的聊天记录摆上了拍卖台。 1. 亚马逊 Ergo：万亿参数，开源了 亚马逊在年度大会 AWS re:Invent 上发布 Ergo，首个自研开源权重模型：</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月1日：御兽文首登月票榜首</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-01/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-01/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
-      <description>11月收官，起点月票榜尘埃落定：轻泉流响《神宠供应商》首登第一，御兽文头一次登顶。番茄热门《全球死考》因删戏风波上了热搜，另有十本完结爽文与两本古代丧尸连载。 今日要闻 11月起点月票榜最终排名出炉。轻泉流响《神宠供应商》全月领跑，月底顶住《玄鉴仙族》的反扑，拿下个人首个月票榜第一，也是御兽题材头一</description>
     </item>
   </channel>
 </rss>
