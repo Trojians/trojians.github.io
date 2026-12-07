@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:09:54 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月7日：〈道诡异仙〉动画扑街，书却涨了58名</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-07/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-07/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>《道诡异仙》动画《火旺》热度不到两万恐扑街，原著却在畅销榜暴涨58名；11月起点新增万订11本，姬叉、金色茉莉花领衔。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月7日：Agent 开发到底在做什么</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-03/</guid>
       <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
       <description>今天的 AI 圈一半在发新模型，一半在踩刹车：亚马逊把万亿参数大模型免费送上门，谷歌让 Gemini 开口快了三倍，而 Anthropic 却把下一代模型的训练推迟到了明年。 1. 亚马逊白送万亿参数大模型 12 月 1 日，亚马逊在 re:Invent 大会上发布 Ergo，这是它首个开源权重的前</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月2日：短剧专项治理来了，霸总重生要降温</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-02/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-02/</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
-      <description>广电总局出手整顿微短剧，霸总、重生这类同质化内容要降温了；阴天神隐《天命皆烬》写了两年十个月，终于在今天凌晨完结；赤戟443期则带来一本年度赛博好书。 今日要闻 12月1日，国家广播电视总局召开微短剧专项治理推进会，部署八个方面重点举措。今年以来，全网已下线有害低俗微短剧19.5万部次，清理同质化作</description>
     </item>
   </channel>
 </rss>
