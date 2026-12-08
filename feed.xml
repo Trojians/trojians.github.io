@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:03:23 GMT</lastBuildDate>
+
+    <item>
+      <title>热榜日报 · 12月8日：寒潮雨雪来袭，局地降温超20℃</title>
+      <link>https://trojians.github.io/post/re-bang-ri-bao-12-08/</link>
+      <guid>https://trojians.github.io/post/re-bang-ri-bao-12-08/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>中东部雨雪持续、寒潮南下，局地降温超20℃；小鹏智驾2027年起收费，段永平谈AI写代码，充电宝“防爆袋”被专家泼冷水。</description>
+    </item>
 
     <item>
       <title>《AI 早报 · 12月8日：英伟达秘密协议曝光，DeepSeek 绕过封锁》</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-03/</guid>
       <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
       <description>NSA 敦促立即转向后量子密码，英伟达联手 SpaceX 把数据中心送上太空，另有公务员接私活被举报、谷歌老号退登锁死等 11 条极客热议。</description>
-    </item>
-
-    <item>
-      <title>热榜日报 · 12月3日：股神谢幕，96岁的巴菲特走了</title>
-      <link>https://trojians.github.io/post/re-bang-ri-bao-12-03/</link>
-      <guid>https://trojians.github.io/post/re-bang-ri-bao-12-03/</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description>今天的热搜一半是告别，一半是人间烟火：96 岁的巴菲特走了，瞒了妻子 12 年的千万大奖被法院判了回来。 1. 巴菲特去世，享年 96 岁 当地时间 12 月 1 日，伯克希尔·哈撒韦公告，名誉董事长沃伦·巴菲特当日平静离世，享年 96 岁。1965 年他接手一家纺织企业，用 60 年做成市值超 1</description>
     </item>
   </channel>
 </rss>
