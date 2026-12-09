@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:01:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:02:44 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月9日：大厂迎来大破解时代，安全修复全员上阵</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-09/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-09/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>大厂接连被攻破、停下业务全力修安全；AI 让不会的技术也能实现，Antigravity 却写不动复杂代码了；还有 Foyer、JS Lens、刻豆三件新玩意。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月9日：〈流浪地球3〉发来5分55秒片段，MOSS来了</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-04/</guid>
       <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
       <description>番茄两本爆款同日卷入抄袭风波，傲无常开仙侠新书，柳岸花又明再添十万均订。</description>
-    </item>
-
-    <item>
-      <title>《极客日报 · 12月4日：Cloudflare 2027 全面后量子化》</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-04/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-04/</guid>
-      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Cloudflare 把全面后量子化提前到 2027 年，阿里云永封账号引热议，另有翻译扩展、Token 年鉴等新玩意。</description>
     </item>
   </channel>
 </rss>
