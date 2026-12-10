@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:04:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:06:48 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月10日：Anthropic CEO 批准盗版 500 万本书</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-10/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-10/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Anthropic CEO 被曝批准盗版 500 万本书登上 HN 热榜第一；V2EX 热议运营小伙用 Claude 重构系统掀翻技术部，还有 AirPods 驼背提醒、纯 Go 编程工作站等新玩意。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月10日：顺丰道歉了，8000元的椅子只卖110</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-05/</guid>
       <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
       <description>雾外江山仙侠新书《造天解道》上线，《绍宋》等6部网文入藏大英图书馆，六号齐发带来刑侦、现言与历史完本好书。</description>
-    </item>
-
-    <item>
-      <title>《极客日报 · 12月5日：AI 重新发现了 NSA 十年前已知的攻击》</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-05/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-05/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>AI 重新发现 NSA 十年前已知的密码攻击；Gemini、Claude 订阅接连被封；旧 5K iMac 一根线变身外接显示器。</description>
     </item>
   </channel>
 </rss>
