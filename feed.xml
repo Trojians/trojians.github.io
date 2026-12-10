@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:06:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:07:13 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月10日：白鸦群里再撕鹤守刷票，情何以甚扬言法院见</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-10/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-10/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>白鸦在作者群里公开喊话起点高管，列出鹤守刷票六条细节，情何以甚被拖下水扬言法院见；六部网文入藏大英图书馆，马伯庸《楚弓计划》上市。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月10日：Anthropic CEO 批准盗版 500 万本书</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-06/</guid>
       <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
       <description>OpenAI 与 Anthropic 联名披露未发布模型发现互联网密码学弱点，九家巨头力挺后量子迁移；英伟达迟交季报、内控被认定重大缺陷；千问开源 Qwen4-35B-A3B；YouTube 把纯 AI 音乐踢出订阅分成。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月5日：雾外江山开新书，六号齐发</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-05/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-05/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>雾外江山仙侠新书《造天解道》上线，《绍宋》等6部网文入藏大英图书馆，六号齐发带来刑侦、现言与历史完本好书。</description>
     </item>
   </channel>
 </rss>
