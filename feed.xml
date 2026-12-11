@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:04:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:02:11 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月11日：GitLab 被曝推送提示词注入</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-11/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-11/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Anthropic CEO 澄清立场、GitLab 被曝向全量实例推送提示词注入，另有 A7s、PodLocal、compo 等一波开源新玩意。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月11日：明年养老金继续涨，以色列一夜变天</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-06/</guid>
       <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
       <description>本周起点43位作者齐开新书，赤戟12月养肥书单出炉，六部网文入藏大英图书馆。</description>
-    </item>
-
-    <item>
-      <title>《极客日报 · 12月6日：Anthropic 与 OpenAI 联手示警密码学》</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-06/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-06/</guid>
-      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Anthropic 与 OpenAI 联名示警密码学弱点，V2EX 争论 NAS 是否过时，旧 5K iMac 靠一根线重获新生。</description>
     </item>
   </channel>
 </rss>
