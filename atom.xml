@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:00:40 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:01:52 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月12日：1957分热帖质疑TRACE法案</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-12/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-12/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>6.3 被夸听话、陌生人聊天站翻红、1957 分热帖质疑 TRACE 法案会卡住开源模型。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月12日：四级霸榜，医保400元三年不涨</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-07/</guid>
       <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
       <description>《道诡异仙》动画《火旺》热度不到两万恐扑街，原著却在畅销榜暴涨58名；11月起点新增万订11本，姬叉、金色茉莉花领衔。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月7日：Agent 开发到底在做什么</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-07/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-07/</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Agent 是今天的绝对主角：V2EX 追问 Agent 开发的本质，HN 复盘 Agent 记忆的苦涩教训，还有一门为 AI 协作而生的新语言 Qi 登场。</description>
     </item>
   </channel>
 </rss>
