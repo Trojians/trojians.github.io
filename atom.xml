@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:41:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:05:21 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月12日：讨论起点书，龙空竟被腾讯发律师函</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-12/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-12/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>龙空论坛因讨论起点小说《重生2001从成为腾讯股东开始》被腾讯发律师函，阅文与腾讯的短剧合作同时加码；《清光宝鉴》《大赤仙门》同日完结，另推《四十九条末世规则》等五本书。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月12日：1957分热帖质疑TRACE法案</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-08/</guid>
       <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
       <description>英伟达与中国监管的秘密协议曝光，GitHub Copilot Fusion 登顶编码榜单，蚂蚁开源 560B 多模态模型，Anthropic 实验称 AI 编程未增加论文产出。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月7日：〈道诡异仙〉动画扑街，书却涨了58名</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-07/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-07/</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>《道诡异仙》动画《火旺》热度不到两万恐扑街，原著却在畅销榜暴涨58名；11月起点新增万订11本，姬叉、金色茉莉花领衔。</description>
     </item>
   </channel>
 </rss>
