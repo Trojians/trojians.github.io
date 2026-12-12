@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:58:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:00:40 GMT</lastBuildDate>
+
+    <item>
+      <title>热榜日报 · 12月12日：四级霸榜，医保400元三年不涨</title>
+      <link>https://trojians.github.io/post/re-bang-ri-bao-12-12/</link>
+      <guid>https://trojians.github.io/post/re-bang-ri-bao-12-12/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>四六级霸占热搜，居民医保400元三年不涨，苹果糖、协和“4+4”、机器蛛与NBA杯决赛同登今日热榜。</description>
+    </item>
 
     <item>
       <title>AI 早报 · 12月12日：GPT-6.3 翻车 24 天就杀回来了</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-07/</guid>
       <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
       <description>Agent 是今天的绝对主角：V2EX 追问 Agent 开发的本质，HN 复盘 Agent 记忆的苦涩教训，还有一门为 AI 协作而生的新语言 Qi 登场。</description>
-    </item>
-
-    <item>
-      <title>热榜日报 · 12月7日：歼-35A真机进馆，航展三十年再出发</title>
-      <link>https://trojians.github.io/post/re-bang-ri-bao-12-07/</link>
-      <guid>https://trojians.github.io/post/re-bang-ri-bao-12-07/</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>歼-35A真机首次进馆亮相珠海航展，护学岗100%全覆盖，人民日报三问线上售药乱象，萍乡烟花爆竹厂爆炸，阿莫西林不是消炎药，共享押金“退款成功”却没到账。</description>
     </item>
   </channel>
 </rss>
