@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 04:01:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:10:05 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月13日：OpenAI连碰两道数学难题</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-13/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-13/</guid>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+      <description>OpenAI连碰abc猜想与扩展黎曼假设，V2EX热议模型实战与Gemini地区名单，新工具与开源项目轮番登场。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月13日：南京默哀，幸存者只剩19位</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-08/</guid>
       <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
       <description>历史系之狼颈动脉长斑块，写完《江左伪郎》就长休；另有两本重生回高三新推与十二本老牌好书合集。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月8日：AI 让混子同事也能写代码了</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-08/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-08/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>AI 抹平程序员差距引热议，Linux 内核曝 TCP 端口劫持漏洞，另有饭喜小程序、Slipout 离席锁屏与新手爸爸手搓育儿 App。</description>
     </item>
   </channel>
 </rss>
