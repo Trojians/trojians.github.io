@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:10:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:03:36 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月13日：唐家三少进作协领导班子</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-13/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-13/</guid>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
+      <description>唐家三少进新一届作协领导班子，本周起点13本完结偏冷清，赤戟12月月度精选称有4本年度级。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月13日：OpenAI连碰两道数学难题</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-09/</guid>
       <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
       <description>谷歌 Nano Banana 3 发布，改图能拆图层；MiniMax Code 用一半 Token 叫板 Claude Code；微软喊话国会给 AI 立法；Codex 帮微软堵上 9.8 分漏洞。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月8日：历史系之狼病倒，〈江左伪郎〉后或长休</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-08/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-08/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>历史系之狼颈动脉长斑块，写完《江左伪郎》就长休；另有两本重生回高三新推与十二本老牌好书合集。</description>
     </item>
   </channel>
 </rss>
