@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:02:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:01:25 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月14日：AI攻破HDMI加密</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-14/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-14/</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>AI智能体靠303款显示器私钥攻破HDMI的HDCP加密，V2EX热议开源平台KYC与密码管理器，分享创造有离线转写、跨系统投送与截图工具。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月14日：甘肃地震39人遇难，贾跃亭不造车了</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-09/</guid>
       <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
       <description>白金大神最白的乌鸦发单章向鹤守月满池宣战，月票榜「踩头」二三十票引爆双鸟之争；赤戟推书单444带来东晋历史、杀伐剑修与魔改HP。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月9日：大厂迎来大破解时代，安全修复全员上阵</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-09/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-09/</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <description>大厂接连被攻破、停下业务全力修安全；AI 让不会的技术也能实现，Antigravity 却写不动复杂代码了；还有 Foyer、JS Lens、刻豆三件新玩意。</description>
     </item>
   </channel>
 </rss>
