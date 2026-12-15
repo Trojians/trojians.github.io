@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:03:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:05:48 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月15日：一书白金横扫天涯封笔转短剧</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-15/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-15/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>横扫天涯一书白金封笔转短剧，贰更太监一年多又开新书《贼官》，阴天神隐5本书4本万订。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月15日：DeepSeek新版霸榜HN</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-11/</guid>
       <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
       <description>时代周刊把 2026 年度人物颁给 Anthropic 掌门人阿莫迪，谷歌发布两款转写模型，英国法院裁定模型权重不算侵权复制品。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月10日：白鸦群里再撕鹤守刷票，情何以甚扬言法院见</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-10/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-10/</guid>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>白鸦在作者群里公开喊话起点高管，列出鹤守刷票六条细节，情何以甚被拖下水扬言法院见；六部网文入藏大英图书馆，马伯庸《楚弓计划》上市。</description>
     </item>
   </channel>
 </rss>
