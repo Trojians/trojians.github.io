@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:01:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:03:28 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月15日：DeepSeek新版霸榜HN</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-15/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-15/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>DeepSeek V4.1 Flash 新版以 2097 分霸榜 Hacker News，OpenAI Skydive 主打十倍速操控电脑；V2EX 热议 AI 面试与自荐应用，分享创造有审 Diff、免登录测试与墨刀 CLI。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月15日：王菲隔23年发新歌</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-10/</guid>
       <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
       <description>白鸦在作者群里公开喊话起点高管，列出鹤守刷票六条细节，情何以甚被拖下水扬言法院见；六部网文入藏大英图书馆，马伯庸《楚弓计划》上市。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月10日：Anthropic CEO 批准盗版 500 万本书</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-10/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-10/</guid>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Anthropic CEO 被曝批准盗版 500 万本书登上 HN 热榜第一；V2EX 热议运营小伙用 Claude 重构系统掀翻技术部，还有 AirPods 驼背提醒、纯 Go 编程工作站等新玩意。</description>
     </item>
   </channel>
 </rss>
