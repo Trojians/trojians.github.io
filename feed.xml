@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:03:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:03:52 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月16日：南派三叔也要直播码字了</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-16/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-16/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>南派三叔也要直播码字，书旗明年投入3亿元，番茄IP杀进长剧；赤戟第445期推《我在美国搞内战》等三本。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月16日：iOS零日漏洞被直接公开</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-12/</guid>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
       <description>OpenAI 24 天连发两代旗舰，GPT-6.3 能看会听还能连轴转 24 小时；谷歌、DeepMind 同日发力，OpenAI 还在上海落了子。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月11日：双鸟大战变吃瓜现场，月票榜规则或将再改</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-11/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-11/</guid>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <description>双鸟大战第三回合变成大神吃瓜现场：妖僧花无缺开炮、轻泉流响把鸦鹤写进小说、白乌鸦登顶月票第一；另推《今夜无人入眠》等五本书。</description>
     </item>
   </channel>
 </rss>
