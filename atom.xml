@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:03:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:06:41 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月17日：写太黄错失十二天王？</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-17/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-17/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>传小夕岁因写得太黄错失起点十二天王；两本完本末世文与一本出租屋文学值得收。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月17日：安娜的档案宣告终结</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-13/</guid>
       <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
       <description>OpenAI 企业业务差目标 42%，内部模型宣称攻下 12 道数学难题，B站处置 400 万条 AI 评论，Anthropic 联创向近 2000 万儿童赠股。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月12日：讨论起点书，龙空竟被腾讯发律师函</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-12/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-12/</guid>
-      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>龙空论坛因讨论起点小说《重生2001从成为腾讯股东开始》被腾讯发律师函，阅文与腾讯的短剧合作同时加码；《清光宝鉴》《大赤仙门》同日完结，另推《四十九条末世规则》等五本书。</description>
     </item>
   </channel>
 </rss>
