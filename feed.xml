@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:01:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:03:25 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月17日：安娜的档案宣告终结</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-17/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-17/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>安娜的档案被锁服务器宣告终结，V2EX 怀念古法编程，Rust 新作 Starling 与 Mitmora 登场，谷歌发布网络防御模型 Gemini Titanium。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月17日：羊年春晚官宣，海底捞发近亿元黄金</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-12/</guid>
       <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
       <description>龙空论坛因讨论起点小说《重生2001从成为腾讯股东开始》被腾讯发律师函，阅文与腾讯的短剧合作同时加码；《清光宝鉴》《大赤仙门》同日完结，另推《四十九条末世规则》等五本书。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月12日：1957分热帖质疑TRACE法案</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-12/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-12/</guid>
-      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <description>6.3 被夸听话、陌生人聊天站翻红、1957 分热帖质疑 TRACE 法案会卡住开源模型。</description>
     </item>
   </channel>
 </rss>
