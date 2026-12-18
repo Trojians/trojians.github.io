@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:12:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:04:30 GMT</lastBuildDate>
+
+    <item>
+      <title>热榜日报 · 12月18日：今冬首个暴雪橙色预警来了</title>
+      <link>https://trojians.github.io/post/re-bang-ri-bao-12-18/</link>
+      <guid>https://trojians.github.io/post/re-bang-ri-bao-12-18/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>今冬首个暴雪橙色预警发布，TikTok被欧盟罚137亿元，癌症疫苗II期达标，手机拔卡防骗、诈捐被拘与《复联5》百万退票同登热榜。</description>
+    </item>
 
     <item>
       <title>AI 早报 · 12月18日：Claude挖出数百条生物猜想，悬赏1亿美元</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-13/</guid>
       <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
       <description>OpenAI连碰abc猜想与扩展黎曼假设，V2EX热议模型实战与Gemini地区名单，新工具与开源项目轮番登场。</description>
-    </item>
-
-    <item>
-      <title>热榜日报 · 12月13日：南京默哀，幸存者只剩19位</title>
-      <link>https://trojians.github.io/post/re-bang-ri-bao-12-13/</link>
-      <guid>https://trojians.github.io/post/re-bang-ri-bao-12-13/</guid>
-      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
-      <description>南京公祭日默哀、幸存者仅剩19位，《狂徒末路》假国企被打假，海狸家闭店、充电宝乘机新规与117岁最长寿老人离世同登热榜。</description>
     </item>
   </channel>
 </rss>
