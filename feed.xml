@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:04:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:07:55 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月18日：一觉醒来全公司Claude被封</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-18/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-18/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>全公司 Claude 账号一夜全封，个人微信收款码实现自动开通，Mistral 发布 5 代 Nano 与 Flash，HN 为手机所有权吵到 1802 分。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月18日：今冬首个暴雪橙色预警来了</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-13/</guid>
       <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
       <description>唐家三少进新一届作协领导班子，本周起点13本完结偏冷清，赤戟12月月度精选称有4本年度级。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月13日：OpenAI连碰两道数学难题</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-13/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-13/</guid>
-      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
-      <description>OpenAI连碰abc猜想与扩展黎曼假设，V2EX热议模型实战与Gemini地区名单，新工具与开源项目轮番登场。</description>
     </item>
   </channel>
 </rss>
