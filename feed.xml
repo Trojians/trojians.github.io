@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:07:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:06:30 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月18日：《末日乐园》剧版定档平安夜</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-18/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-18/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <description>《末日乐园》剧版《明日乐园》定档12月24日；起点月票榜前十七本白金，番茄在读最高的是新人写的恐怖游戏文。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月18日：一觉醒来全公司Claude被封</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-14/</guid>
       <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
       <description>老游戏拖住黑客AI、MiniMax借来DeepSeek、英伟达整机只租不卖，近50万Claude用户最想要更安全。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月13日：唐家三少进作协领导班子</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-13/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-13/</guid>
-      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
-      <description>唐家三少进新一届作协领导班子，本周起点13本完结偏冷清，赤戟12月月度精选称有4本年度级。</description>
     </item>
   </channel>
 </rss>
