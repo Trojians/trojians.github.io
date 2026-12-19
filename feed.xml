@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:10:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:03:38 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月19日：柳下挥开新书，唐三土豆来打赏</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-19/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-19/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>柳下挥都市新书《我见青妖多妩媚》上线，唐家三少、天蚕土豆等大神打赏助力；贰更再开新书，十三本完本熬夜书单备好。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月19日：安娜档案种子告急，1068分登顶HN</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-15/</guid>
       <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
       <description>OpenAI、谷歌、DeepSeek 同日把 AI 推上桌面抢鼠标，AI 黑客攻入约80个美国政府机构，可灵一条视频直出45秒。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月14日：五个老读者一个能签约起点</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-14/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-14/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
-      <description>起点资深读者投稿过稿率高达22%，五个老书虫一个能签约；另推《深海余烬》《犹怜》等五本。</description>
     </item>
   </channel>
 </rss>
