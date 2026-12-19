@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:04:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:10:07 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月19日：安娜档案种子告急，1068分登顶HN</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-19/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-19/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>V2EX 吵 vibe coding 是真是吹，安娜档案种子分诊以 1068 分登顶 Hacker News，另有 Brif、岛仔、Replica 等新工具。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月19日：尊界召回2.5万辆，347万人上考场</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-14/</guid>
       <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
       <description>起点资深读者投稿过稿率高达22%，五个老书虫一个能签约；另推《深海余烬》《犹怜》等五本。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月14日：AI攻破HDMI加密</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-14/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-14/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
-      <description>AI智能体靠303款显示器私钥攻破HDMI的HDCP加密，V2EX热议开源平台KYC与密码管理器，分享创造有离线转写、跨系统投送与截图工具。</description>
     </item>
   </channel>
 </rss>
