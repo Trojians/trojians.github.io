@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:06:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:04:07 GMT</lastBuildDate>
+
+    <item>
+      <title>热榜日报 · 12月19日：尊界召回2.5万辆，347万人上考场</title>
+      <link>https://trojians.github.io/post/re-bang-ri-bao-12-19/</link>
+      <guid>https://trojians.github.io/post/re-bang-ri-bao-12-19/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>尊界V800调查结论公布、江淮召回25321辆；347万人考研开考；四部门约谈哈尔滨病猪肉事件；3元差评拖垮60万小店；刘德华公开结婚照与结婚日期。</description>
+    </item>
 
     <item>
       <title>AI 早报 · 12月19日：ChatGPT能边聊边看了</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-14/</guid>
       <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
       <description>AI智能体靠303款显示器私钥攻破HDMI的HDCP加密，V2EX热议开源平台KYC与密码管理器，分享创造有离线转写、跨系统投送与截图工具。</description>
-    </item>
-
-    <item>
-      <title>热榜日报 · 12月14日：甘肃地震39人遇难，贾跃亭不造车了</title>
-      <link>https://trojians.github.io/post/re-bang-ri-bao-12-14/</link>
-      <guid>https://trojians.github.io/post/re-bang-ri-bao-12-14/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
-      <description>甘肃会宁5.8级地震已致39人遇难，贾跃亭宣布法拉第未来退出造车，G20峰会迈阿密开幕，中东部四预警齐发，月底油价有望下调。</description>
     </item>
   </channel>
 </rss>
