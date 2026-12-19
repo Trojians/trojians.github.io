@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:14:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:06:32 GMT</lastBuildDate>
+
+    <item>
+      <title>AI 早报 · 12月19日：ChatGPT能边聊边看了</title>
+      <link>https://trojians.github.io/post/ai-zao-bao-12-19/</link>
+      <guid>https://trojians.github.io/post/ai-zao-bao-12-19/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>GPT-Live-1.2 让 ChatGPT 边聊边看，Gemini Helium 同价少费四成，Meta 与 Mistral 开源模型齐发，人形机器人立下百项标准目标。</description>
+    </item>
 
     <item>
       <title>书荒日报 · 12月18日：起点编辑跪求新人学小白文</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/re-bang-ri-bao-12-14/</guid>
       <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
       <description>甘肃会宁5.8级地震已致39人遇难，贾跃亭宣布法拉第未来退出造车，G20峰会迈阿密开幕，中东部四预警齐发，月底油价有望下调。</description>
-    </item>
-
-    <item>
-      <title>AI 早报 · 12月14日：黑客AI被俄罗斯方块拖住</title>
-      <link>https://trojians.github.io/post/ai-zao-bao-12-14/</link>
-      <guid>https://trojians.github.io/post/ai-zao-bao-12-14/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
-      <description>老游戏拖住黑客AI、MiniMax借来DeepSeek、英伟达整机只租不卖，近50万Claude用户最想要更安全。</description>
     </item>
   </channel>
 </rss>
