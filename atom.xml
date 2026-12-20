@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 04:11:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:02:40 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月20日：Anthropic被骂上HN榜首</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-20/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-20/</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Anthropic国内外被追问，本地模型、DreamWiki与30T云盘扩容工具成今日看点。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月20日：0℃线压到广东了</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-15/</guid>
       <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
       <description>横扫天涯一书白金封笔转短剧，贰更太监一年多又开新书《贼官》，阴天神隐5本书4本万订。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月15日：DeepSeek新版霸榜HN</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-15/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-15/</guid>
-      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
-      <description>DeepSeek V4.1 Flash 新版以 2097 分霸榜 Hacker News，OpenAI Skydive 主打十倍速操控电脑；V2EX 热议 AI 面试与自荐应用，分享创造有审 Diff、免登录测试与墨刀 CLI。</description>
     </item>
   </channel>
 </rss>
