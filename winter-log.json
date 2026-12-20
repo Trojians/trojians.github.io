@@ -914,16 +914,29 @@
     },
     {
       "date": "2026-12-19",
-      "minTemp": -21.7,
       "maxTemp": -16.7,
+      "minTemp": -21.7,
+      "snow": false,
+      "song": "青花瓷 · Jay Chou",
       "titles": {
         "ai": "AI 早报 · 12月19日：ChatGPT能边聊边看了",
         "jike": "极客日报 · 12月19日：安娜档案种子告急，1068分登顶HN",
         "rebang": "热榜日报 · 12月19日：尊界召回2.5万辆，347万人上考场",
         "shuhuang": "书荒日报 · 12月19日：柳下挥开新书，唐三土豆来打赏"
-      },
-      "song": "青花瓷 · Jay Chou",
-      "snow": false
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "maxTemp": -13,
+      "minTemp": -21,
+      "snow": false,
+      "song": "成都 · 赵雷",
+      "titles": {
+        "ai": "AI 早报 · 12月20日：Claude不帮别人练大模型了",
+        "jike": "极客日报 · 12月20日：Anthropic被骂上HN榜首",
+        "rebang": "热榜日报 · 12月20日：0℃线压到广东了",
+        "shuhuang": "书荒日报 · 12月20日：写书对线，可能立三等功"
+      }
     }
   ],
   "firstSnow": "2026-10-27",
