@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:13:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:57:44 GMT</lastBuildDate>
+
+    <item>
+      <title>AI 早报 · 12月20日：Claude不帮别人练大模型了</title>
+      <link>https://trojians.github.io/post/ai-zao-bao-12-20/</link>
+      <guid>https://trojians.github.io/post/ai-zao-bao-12-20/</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Anthropic 将拦截预训练研究，世界人工智能合作组织在上海实体化运行，腾讯 WorkBuddy 接入阿里 Qwen4-Max。</description>
+    </item>
 
     <item>
       <title>书荒日报 · 12月19日：柳下挥开新书，唐三土豆来打赏</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/re-bang-ri-bao-12-15/</guid>
       <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
       <description>G20迈阿密峰会、甘肃震区安置、武汉暴雪停课、王菲隔23年发新EP、二线豪车价格腰斩、哈尔滨大雪人19.5米归来。</description>
-    </item>
-
-    <item>
-      <title>AI 早报 · 12月15日：三家AI都来抢你的鼠标</title>
-      <link>https://trojians.github.io/post/ai-zao-bao-12-15/</link>
-      <guid>https://trojians.github.io/post/ai-zao-bao-12-15/</guid>
-      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
-      <description>OpenAI、谷歌、DeepSeek 同日把 AI 推上桌面抢鼠标，AI 黑客攻入约80个美国政府机构，可灵一条视频直出45秒。</description>
     </item>
   </channel>
 </rss>
