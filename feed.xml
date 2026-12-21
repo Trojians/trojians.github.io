@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:02:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:03:30 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月21日：有人要拦Anthropic的流量</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-21/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-21/</guid>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Anthropic流量被拦、Gemini标题泄露，国内则吵起DeepSeek与Codex，另有3.33MB的Typora平替等新玩意。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月21日：上海清退8万网约车？官方辟谣</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-16/</guid>
       <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
       <description>南派三叔也要直播码字，书旗明年投入3亿元，番茄IP杀进长剧；赤戟第445期推《我在美国搞内战》等三本。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月16日：iOS零日漏洞被直接公开</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-16/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-16/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
-      <description>研究者称等不到苹果回应，直接公开 iOS 零日漏洞，以 2097 分霸榜 Hacker News；V2EX 热议加税与健身，分享创造有 Tutti 同播、SeePic 与电路解谜游戏。</description>
     </item>
   </channel>
 </rss>
