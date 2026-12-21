@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:03:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:03:57 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月21日：树下野狐20年写了528万字</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-21/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-21/</guid>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description>树下野狐写20多年总字数才约528万字；玄鉴同人半年完结创起点同人纪录，年度科幻盘点与十本热血爽文同日更新。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月21日：有人要拦Anthropic的流量</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-17/</guid>
       <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
       <description>谷歌为 Gemini 进儿童账户赔 10 亿美元，DeepMind 把网络安全模型 Gemini Titanium 分级发放，Meta 视频模型明码标价，欧盟拟禁止 AI 裁人。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月16日：南派三叔也要直播码字了</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-16/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-16/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
-      <description>南派三叔也要直播码字，书旗明年投入3亿元，番茄IP杀进长剧；赤戟第445期推《我在美国搞内战》等三本。</description>
     </item>
   </channel>
 </rss>
