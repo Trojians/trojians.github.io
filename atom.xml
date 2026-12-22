@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:00:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:04:16 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月22日：V2EX长出七座岛</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-22/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-22/</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description>V2EX长出七座岛的虚拟世界，年底prompt走红，终端补全、凭据网关与3.3MB编辑器排队登场。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月22日：DeepSeek将按量收费</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-17/</guid>
       <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
       <description>传小夕岁因写得太黄错失起点十二天王；两本完本末世文与一本出租屋文学值得收。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月17日：安娜的档案宣告终结</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-17/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-17/</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>安娜的档案被锁服务器宣告终结，V2EX 怀念古法编程，Rust 新作 Starling 与 Mitmora 登场，谷歌发布网络防御模型 Gemini Titanium。</description>
     </item>
   </channel>
 </rss>
