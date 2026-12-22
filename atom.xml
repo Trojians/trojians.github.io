@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:02:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:00:34 GMT</lastBuildDate>
+
+    <item>
+      <title>热榜日报 · 12月22日：DeepSeek将按量收费</title>
+      <link>https://trojians.github.io/post/re-bang-ri-bao-12-22/</link>
+      <guid>https://trojians.github.io/post/re-bang-ri-bao-12-22/</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description>DeepSeek将按量收费、宝马5系海报价22.98万、成都唐代铜钱请上交、蛟龙号完成7000米级海试，冬至吃饺子。</description>
+    </item>
 
     <item>
       <title>AI 早报 · 12月22日：Claude免费升级，OpenAI却关门</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-17/</guid>
       <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
       <description>安娜的档案被锁服务器宣告终结，V2EX 怀念古法编程，Rust 新作 Starling 与 Mitmora 登场，谷歌发布网络防御模型 Gemini Titanium。</description>
-    </item>
-
-    <item>
-      <title>热榜日报 · 12月17日：羊年春晚官宣，海底捞发近亿元黄金</title>
-      <link>https://trojians.github.io/post/re-bang-ri-bao-12-17/</link>
-      <guid>https://trojians.github.io/post/re-bang-ri-bao-12-17/</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
-      <description>羊年春晚主题官宣，海底捞向近万名一线员工发近亿元黄金；南方雨雪冰冻今夜再来，个人养老金1.2万元额度年底清零，东契奇单节31分破科比纪录，充电宝乘机新规征求意见。</description>
     </item>
   </channel>
 </rss>
