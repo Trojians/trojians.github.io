@@ -950,6 +950,19 @@
         "rebang": "热榜日报 · 12月21日：上海清退8万网约车？官方辟谣",
         "shuhuang": "书荒日报 · 12月21日：树下野狐20年写了528万字"
       }
+    },
+    {
+      "date": "2026-12-22",
+      "minTemp": null,
+      "maxTemp": null,
+      "titles": {
+        "ai": "AI 早报 · 12月22日：Claude免费升级，OpenAI却关门",
+        "rebang": "热榜日报 · 12月22日：DeepSeek将按量收费",
+        "jike": "极客日报 · 12月22日：V2EX长出七座岛",
+        "shuhuang": "书荒日报 · 12月22日：老鹰吃小鸡的“小目标”"
+      },
+      "song": "春三月 · 司南",
+      "snow": null
     }
   ],
   "firstSnow": "2026-10-27",
