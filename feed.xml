@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 04:07:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:08:08 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月23日：172条回复吵AI到底谁更强</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-23/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-23/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>V2EX 172条回复吵AI强弱，老婆替他换了辆SU7，星舰被塔架夹住冲上HN。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月23日：星舰整枚被筷子夹回来了</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-18/</guid>
       <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
       <description>起点编辑星河跪求新人学小白文、别学乌贼；万订小说断更四月回来完结，咬狗新书《捉鬼职业技术学院》上线，另有两本完本军事爽文与十五本爽文书单。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月18日：一觉醒来全公司Claude被封</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-18/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-18/</guid>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <description>全公司 Claude 账号一夜全封，个人微信收款码实现自动开通，Mistral 发布 5 代 Nano 与 Flash，HN 为手机所有权吵到 1802 分。</description>
     </item>
   </channel>
 </rss>
