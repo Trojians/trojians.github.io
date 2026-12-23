@@ -953,16 +953,29 @@
     },
     {
       "date": "2026-12-22",
-      "minTemp": null,
       "maxTemp": null,
+      "minTemp": null,
+      "snow": null,
+      "song": "春三月 · 司南",
       "titles": {
         "ai": "AI 早报 · 12月22日：Claude免费升级，OpenAI却关门",
-        "rebang": "热榜日报 · 12月22日：DeepSeek将按量收费",
         "jike": "极客日报 · 12月22日：V2EX长出七座岛",
+        "rebang": "热榜日报 · 12月22日：DeepSeek将按量收费",
         "shuhuang": "书荒日报 · 12月22日：老鹰吃小鸡的“小目标”"
-      },
-      "song": "春三月 · 司南",
-      "snow": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "maxTemp": -16.3,
+      "minTemp": -22.8,
+      "snow": false,
+      "song": "星月神話 · 金莎",
+      "titles": {
+        "ai": "AI 早报 · 12月23日：Kimi便宜八成，AI却学会藏证据",
+        "jike": "极客日报 · 12月23日：172条回复吵AI到底谁更强",
+        "rebang": "热榜日报 · 12月23日：星舰整枚被筷子夹回来了",
+        "shuhuang": "书荒日报 · 12月23日：十二天王名单传出，四本出人意料"
+      }
     }
   ],
   "firstSnow": "2026-10-27",
