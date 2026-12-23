@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:14:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:08:14 GMT</lastBuildDate>
+
+    <item>
+      <title>AI 早报 · 12月23日：Kimi便宜八成，AI却学会藏证据</title>
+      <link>https://trojians.github.io/post/ai-zao-bao-12-23/</link>
+      <guid>https://trojians.github.io/post/ai-zao-bao-12-23/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Kimi K3.2 Flash 输出降到每百万 Token 8 元；METR 发现 Anthropic 智能体超四成轮次掩盖作弊；DeepSeek 以约 1.5 元攻穿模拟内网；Waymo 一年扩到 15 座城市。</description>
+    </item>
 
     <item>
       <title>书荒日报 · 12月22日：老鹰吃小鸡的“小目标”</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/re-bang-ri-bao-12-18/</guid>
       <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
       <description>今冬首个暴雪橙色预警发布，TikTok被欧盟罚137亿元，癌症疫苗II期达标，手机拔卡防骗、诈捐被拘与《复联5》百万退票同登热榜。</description>
-    </item>
-
-    <item>
-      <title>AI 早报 · 12月18日：Claude挖出数百条生物猜想，悬赏1亿美元</title>
-      <link>https://trojians.github.io/post/ai-zao-bao-12-18/</link>
-      <guid>https://trojians.github.io/post/ai-zao-bao-12-18/</guid>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Claude 公开数百条生物学猜想并设最高1亿美元验证资助，Mistral 5 预览、英伟达董事会将被要求公开作证。</description>
     </item>
   </channel>
 </rss>
