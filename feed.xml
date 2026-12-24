@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:12:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:13:18 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月24日：十二天王回到万订时代</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-24/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-24/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>十二天王疑似名单流出、五本一万多均订，《我在1984当祥子》破万订，三江历史类占比最多。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月24日：一个字体里跑了个操作系统</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-20/</guid>
       <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
       <description>Anthropic 将拦截预训练研究，世界人工智能合作组织在上海实体化运行，腾讯 WorkBuddy 接入阿里 Qwen4-Max。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月19日：柳下挥开新书，唐三土豆来打赏</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-19/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-19/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <description>柳下挥都市新书《我见青妖多妩媚》上线，唐家三少、天蚕土豆等大神打赏助力；贰更再开新书，十三本完本熬夜书单备好。</description>
     </item>
   </channel>
 </rss>
