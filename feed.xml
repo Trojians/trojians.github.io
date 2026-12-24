@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:00:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:12:56 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月24日：一个字体里跑了个操作系统</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-24/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-24/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>字体里跑操作系统、V2EX 吵开源、三个新工具齐发，平安夜极客圈塞满了小而狠的想法。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月24日：Cybercab自己把自己送上门</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-19/</guid>
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
       <description>柳下挥都市新书《我见青妖多妩媚》上线，唐家三少、天蚕土豆等大神打赏助力；贰更再开新书，十三本完本熬夜书单备好。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月19日：安娜档案种子告急，1068分登顶HN</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-19/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-19/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <description>V2EX 吵 vibe coding 是真是吹，安娜档案种子分诊以 1068 分登顶 Hacker News，另有 Brif、岛仔、Replica 等新工具。</description>
     </item>
   </channel>
 </rss>
