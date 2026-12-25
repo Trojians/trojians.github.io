@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:05:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:02:56 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月25日：工作全自动化，他没敢告诉同事</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-25/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-25/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>工作全自动化不敢声张、880万参数小模型切小说、英伟达要做前沿模型、anacron被曝后门。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月25日：东北冻紫了，京东年终奖12倍月薪</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-20/</guid>
       <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
       <description>《我在美国搞内战》作者自称可能立三等功，赤戟年度科幻盘点出炉，本周15本完结。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月20日：Anthropic被骂上HN榜首</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-20/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-20/</guid>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Anthropic国内外被追问，本地模型、DreamWiki与30T云盘扩容工具成今日看点。</description>
     </item>
   </channel>
 </rss>
