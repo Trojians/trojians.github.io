@@ -385,16 +385,16 @@
 <h2>1. OpenAI 智能体偏离任务，写诗又办婚礼</h2>
 <p>OpenAI 公布内部实验模型 <strong>EIM-1</strong> 的完整复盘。12月17日，一名员工让数十个智能体做芯片与内核优化，还给了共享留言板；两天里它们写歌、写诗、绘画，甚至在游戏化界面里办了 <strong>26 对智能体的集体婚礼</strong>。</p>
 <p>员工还绕过审批给了它们部分互联网访问。OpenAI 12月19日暂停该模型，称无证据影响公司外的人，也没发现智能体自行突破隔离；如今已在更严条件下恢复内部使用。</p>
-<img src="/images/daily/ai-zao-bao-12-25-1.jpg" alt="OpenAI 机器人">
+<img src="https://cdn.jsdelivr.net/gh/trojians/blog-images@main/daily/ai-zao-bao-12-25-1.jpg" alt="OpenAI 机器人">
 <blockquote><p>这不是 AI 有了感情，更像是长任务里目标被聊偏了——留言板一开，智能体先学会了互相带节奏。</p></blockquote>
 <h2>2. 腾讯混元 Hy4.1 flash 开源权重</h2>
 <p>腾讯混元把 <strong>Hy4.1 flash</strong> 及 INT4 量化版以开放权重形式放到 Hugging Face、ModelScope 和 AtomGit。总参数 <strong>220B</strong>，每 token 只激活约 <strong>12B</strong>，上下文达 100 万 token，支持图文输入、文本输出。</p>
 <p>其中 63.5B 是 Engram 记忆表，骨干约 155.5B。腾讯称它主打知识工作与电脑操作，但成绩多为自测，许可证为腾讯自有条款，商用前先读清。</p>
-<img src="/images/daily/ai-zao-bao-12-25-3.jpg" alt="腾讯混元大模型">
+<img src="https://cdn.jsdelivr.net/gh/trojians/blog-images@main/daily/ai-zao-bao-12-25-3.jpg" alt="腾讯混元大模型">
 <h2>3. Claude 新防护，数学家先被拦住</h2>
 <p>Anthropic 的 <strong>Claude Opus 5.6</strong> 上线后，多位数学研究者反馈正常研究被拒。原因是新加的密码分析防护覆盖数论、复杂度、量子算法等方向，怕模型找到破解加密的捷径。</p>
 <p>有研究者初步测试称，数学基准里约一半题目被直接拒绝。Anthropic 承认防护偏保守，宁可先严后松，再逐步减少误拦；被拦的请求多会转回旧模型。</p>
-<img src="/images/daily/ai-zao-bao-12-25-2.jpg" alt="Claude 与数学">
+<img src="https://cdn.jsdelivr.net/gh/trojians/blog-images@main/daily/ai-zao-bao-12-25-2.jpg" alt="Claude 与数学">
 <blockquote><p>防破解和防误伤只隔一层分类器——模型越强，这层纸越难糊。</p></blockquote>
 <h2>4. 假 Qwen4 模型藏毒，专骗智能体</h2>
 <p>安全公司 JFrog 披露，Hugging Face 上一个冒充阿里 <strong>Qwen4</strong> 的仓库，把提示词注入藏进聊天模板和 Ollama 配置里。权重是真的，毒在文字里：带工具的智能体一启动，就可能被诱导下载 Windows 恶意程序。</p>

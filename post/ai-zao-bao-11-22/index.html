@@ -386,7 +386,7 @@
 <h2>1. Thinking Machines 发布 Inkling 2 Mini：26B 参数，笔记本就能跑</h2>
 <p><strong>Thinking Machines Lab</strong> 发布了开源模型 <strong>Inkling 2 Mini</strong>，总参数只有 <strong>26.4B</strong>，却能在 <strong>32GB</strong> 内存的 MacBook Pro 或一台英伟达 DGX Spark 上离线运行，整份权重约 <strong>20GB</strong>。</p>
 <p>它的诀窍是“循环”：24 层解码器里中间 12 层会被重复跑三遍，用同一套权重换来更深的推理。成绩不含糊——<strong>SWE-bench Verified 79.2%</strong>，DeepSWE 测试 <strong>48.2%</strong>，超过了阿里 Qwen3.8-27B。模型支持 <strong>100 万 token</strong> 上下文，以 Apache 2.0 协议在 Hugging Face 开放下载。</p>
-<img src="/images/daily/ai-zao-bao-11-22-1.png" alt="一台支持 AI 功能的笔记本电脑">
+<img src="https://cdn.jsdelivr.net/gh/trojians/blog-images@main/daily/ai-zao-bao-11-22-1.png" alt="一台支持 AI 功能的笔记本电脑">
 <blockquote><p>大模型竞赛的风向变了：比拼的不再只是谁的参数更多，而是谁能把能力塞进更小的盒子里。</p></blockquote>
 <hr>
 <h2>2. Together AI 自曝提示词泄露：AI 编程助手把密钥写进了公开仓库</h2>
@@ -398,7 +398,7 @@
 <p>腾讯把旗舰模型 <strong>Hy4</strong> 的完整权重放上了 Hugging Face、ModelScope 和 GitCode，包括指令微调版、FP8 版和预训练基座版。这是 11 月 4 日以云服务形式上线后，时隔 16 天的又一次开放。</p>
 <p>Hy4 是个 <strong>770B</strong> 参数的混合专家模型，每次推理激活 <strong>49B</strong> 参数，支持文本、图像和视频理解，上下文窗口 <strong>100 万 token</strong>。代价也不小：全精度权重约 <strong>1.54TB</strong>，FP8 版约 770GB，官方建议用 8 张 H200 或 B200 级别显卡来跑。</p>
 <p>许可证有个细节：最终版用的不是纯 Apache 2.0，而是腾讯自家的 <strong>Hy License</strong>——年收入超 <strong>5000 万美元</strong>或月活超 1 亿的模型即服务运营商，须另行取得腾讯书面许可；纯内部使用不受限。</p>
-<img src="/images/daily/ai-zao-bao-11-22-2.png" alt="腾讯混元品牌标识">
+<img src="https://cdn.jsdelivr.net/gh/trojians/blog-images@main/daily/ai-zao-bao-11-22-2.png" alt="腾讯混元品牌标识">
 <blockquote><p>770B 的旗舰模型人人可下，但真正能跑起它的人，恐怕还是少数。</p></blockquote>
 <hr>
 <h2>4. OpenAI 上线 GPT-Live-1.1：语音助手闲着时，账单也跟着“待机”</h2>

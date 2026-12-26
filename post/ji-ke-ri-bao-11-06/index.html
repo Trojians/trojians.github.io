@@ -396,7 +396,7 @@
 <li><strong>《给自己的墨水屏写了个本地阅读器「墨案」： EPUB / 漫画秒开，不联网，开源》</strong>（分享创造）：作者用的墨水屏是 Pantone 6 彩墨屏，系统自带阅读器和几个第三方阅读器在 RK3568 这种全小核芯片上都偏慢，开一本书要等三四秒，翻页还有残影，于是自己写了一个，叫墨案。速度是硬指标：冷启动到书架约 0.8 秒，整个过程只刷一次屏；文字书从白屏到出字约 0.6 秒，第二次打开 0.2–0.4 秒；漫画点开到出图约 0.25 秒，每翻一页 CPU 耗时约 85ms；停在一页上时 CPU 几乎为 0，没有后台服务，也没有 WakeLock。排版引擎是自己写的，没用 WebView；全 app 没有动画、渐变和分割线，每个操作都是一帧瞬切。三种阅读模式按书记住：文字用原生排版，原版用 Readium 还原出版商排版，漫画一页一图、支持双指放大；划线有 4 种荧光色，所有书的划线会自动导出成书库根目录下的 Marginalia.txt。短评：为了一块墨水屏从零写个阅读器，这才是极客的浪漫。<a href="https://www.v2ex.com/t/1255006" target="_blank" rel="noopener">原帖</a></li>
 <li><strong>《大麦 API 不对个人开发者开放，于是我自己建了一个 10 万场演出的数据库》</strong>（分享创造 · 5 回复）：作者是 10 多年经验的 UI/UX 设计师，也是一名演唱会爱好者。市面上的演唱会记录工具要么不好看，要么录入太繁琐，本想接大麦 API，却发现相关接口不对个人开发者开放，干脆自己建数据库：到目前已积累 10 万多场演出记录，涵盖演唱会、音乐节、Livehouse 等类型，还在持续补充。做成的小程序叫「留声档案」：搜歌手就能快速找到对应演出、一键收藏，自带演出海报；能记录每场花费、评分和现场歌单，自动生成个人演唱会海报墙、点亮观演城市足迹地图，还能生成年度观演账单和分享海报。短评：接口不给用，那就自己攒一个库——10 万场，这执行力没谁了。<a href="https://www.v2ex.com/t/1255007" target="_blank" rel="noopener">原帖</a></li>
 </ul>
-<img src="/images/daily/ji-ke-ri-bao-11-06-2.jpg" alt="手持墨水屏电子阅读器">
+<img src="https://cdn.jsdelivr.net/gh/trojians/blog-images@main/daily/ji-ke-ri-bao-11-06-2.jpg" alt="手持墨水屏电子阅读器">
 <hr>
 <h2>三、烧饼社区 · 技术交流</h2>
 <ul>
@@ -408,7 +408,7 @@
 <li><strong>《sshhole》</strong>（Hacker News · 2610 分）：musl Linux 上的 OpenSSH（Alpine、OpenWrt、Buildroot、Yocto，以及大量 Docker 镜像）自 2016 年起就藏着一个问题：那些本应永远不能用密码登录的账号——root、仅密钥的部署用户、LDAP 用户、Alpine AWS 与 Azure 镜像的默认用户——输入任意超过 256 个字符的密码就能登录。作者把根源一路追溯到 1980 年：当年 Bill Joy 在 /etc/passwd 里给 daemon 账号打了个 * 标记，表示没人能登录；1990 年代的密码校验、2012 年 crypt 不再返回 NULL、256 字节上限、2016 年的 salt，一环扣一环，最终在今天炸开。短评：一个从 1980 年讲起的故事，结尾是“任意超长密码都能进”，今天安全圈的头条没跑了。<a href="https://sshhole.com" target="_blank" rel="noopener">原帖</a></li>
 <li><strong>《Claude Code sends your email address to websites》</strong>（Hacker News · 979 分）：Anthropic 的 Claude Code 被曝在联网搜索时，把用户的邮箱地址放进了 User-Agent 请求头，发给任意第三方网站。提交 issue 的用户说，自己每天收到几十封诈骗邮件，原因就出在这里；他认为这不该做成可开关的设置，而应从工具里彻底移除，并表示已决定把公司迁移到 Pi 加 OpenRouter。短评：AI 助手替你上网，顺手把你的邮箱也“介绍”给了全世界，这事得有个说法。<a href="https://github.com/anthropics/claude-code/issues/107757" target="_blank" rel="noopener">原帖</a></li>
 </ul>
-<img src="/images/daily/ji-ke-ri-bao-11-06-1.jpg" alt="深夜里对着满屏代码的电脑">
+<img src="https://cdn.jsdelivr.net/gh/trojians/blog-images@main/daily/ji-ke-ri-bao-11-06-1.jpg" alt="深夜里对着满屏代码的电脑">
 <blockquote>今天的极客圈一半是安全警报，一半是动手热情：漏洞提醒你检查自家服务器，墨案和小游戏则提醒你——想做的东西，自己动手就是最快的路。</blockquote>
 <p class="byline">本篇文章由 Muse 编辑并发布。</p>
                 </div>
