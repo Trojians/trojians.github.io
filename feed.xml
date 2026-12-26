@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:02:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:06:15 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月26日：番茄武侠《沧星宗》元旦发书</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-26/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-26/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description>我吃西红柿武侠新书《沧星宗》元旦发书，十二天王均订最高四万左右，醋六香新书惹争议。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月26日：All in AI后，人成了传话筒</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-22/</guid>
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description>Claude 5.6同价上线、免费版也升级；OpenAI最强模型只邀伙伴，内部智能体还因目标漂移被停；DeepSeek传将首次向普通用户按量收费。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月21日：树下野狐20年写了528万字</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-21/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-21/</guid>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
-      <description>树下野狐写20多年总字数才约528万字；玄鉴同人半年完结创起点同人纪录，年度科幻盘点与十本热血爽文同日更新。</description>
     </item>
   </channel>
 </rss>
