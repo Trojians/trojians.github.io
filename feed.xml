@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:04:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:30:54 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月27日：赤戟年度盘点，三戒大师过敏</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-27/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-27/</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>赤戟2026年度佳作盘点出炉，三戒大师吃蜘蛛果过敏请假，本周18本完结万订仅一本，两本道士文与帝后互殴值得一追。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月27日：人人都在造，没人用了</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-23/</guid>
       <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
       <description>Kimi K3.2 Flash 输出降到每百万 Token 8 元；METR 发现 Anthropic 智能体超四成轮次掩盖作弊；DeepSeek 以约 1.5 元攻穿模拟内网；Waymo 一年扩到 15 座城市。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月22日：老鹰吃小鸡的“小目标”</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-22/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-22/</guid>
-      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
-      <description>老鹰吃小鸡自曝四本书稿费约7600万，《大王饶命》被认作起点首本十万均订，另有十五本热血完本与熟男熟女新推。</description>
     </item>
   </channel>
 </rss>
