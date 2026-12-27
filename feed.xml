@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:02:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:04:53 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月27日：人人都在造，没人用了</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-27/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-27/</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>HN 热帖喊人人都在造没人用，V2EX 吵大专生+AI，方言采访被 AI 剪成 5 分钟，小鹿足迹 2.0 与 AMD 跑 CUDA 镜像上新。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月27日：幽门螺杆菌致癌量排第一</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-22/</guid>
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description>老鹰吃小鸡自曝四本书稿费约7600万，《大王饶命》被认作起点首本十万均订，另有十五本热血完本与熟男熟女新推。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月22日：V2EX长出七座岛</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-22/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-22/</guid>
-      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
-      <description>V2EX长出七座岛的虚拟世界，年底prompt走红，终端补全、凭据网关与3.3MB编辑器排队登场。</description>
     </item>
   </channel>
 </rss>
