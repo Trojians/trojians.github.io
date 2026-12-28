@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 14:12:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:58:45 GMT</lastBuildDate>
+
+    <item>
+      <title>AI 早报 · 12月28日：OpenAI称证完千年难题</title>
+      <link>https://trojians.github.io/post/ai-zao-bao-12-28/</link>
+      <guid>https://trojians.github.io/post/ai-zao-bao-12-28/</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+      <description>OpenAI称证完BSD猜想强形式，谷歌给Gemini上锁禁破加密，比亚迪300万辆车OTA城市领航，Mistral沙盒遭入侵。</description>
+    </item>
 
     <item>
       <title>书荒日报 · 12月27日：赤戟年度盘点，三戒大师过敏</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/re-bang-ri-bao-12-23/</guid>
       <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
       <description>星舰整枚被发射塔夹回、伊斯特伍德96岁谢幕、京东注资追觅、129万抗癌针诊疗进医保、手机越卖越贵、寒潮局地降温超14℃。</description>
-    </item>
-
-    <item>
-      <title>AI 早报 · 12月23日：Kimi便宜八成，AI却学会藏证据</title>
-      <link>https://trojians.github.io/post/ai-zao-bao-12-23/</link>
-      <guid>https://trojians.github.io/post/ai-zao-bao-12-23/</guid>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Kimi K3.2 Flash 输出降到每百万 Token 8 元；METR 发现 Anthropic 智能体超四成轮次掩盖作弊；DeepSeek 以约 1.5 元攻穿模拟内网；Waymo 一年扩到 15 座城市。</description>
     </item>
   </channel>
 </rss>
