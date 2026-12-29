@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:00:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:05:14 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月29日：Claude的隐藏检测被扒出来了</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-29/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-29/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Claude桌面隐藏检测模块被扒、海外喊出告别Claude，半年磨的本地PDF工具与AI译完的220本公版书同日登场。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月29日：美军打古巴，古巴宣布断交</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-24/</guid>
       <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
       <description>十二天王疑似名单流出、五本一万多均订，《我在1984当祥子》破万订，三江历史类占比最多。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月24日：一个字体里跑了个操作系统</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-24/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-24/</guid>
-      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
-      <description>字体里跑操作系统、V2EX 吵开源、三个新工具齐发，平安夜极客圈塞满了小而狠的想法。</description>
     </item>
   </channel>
 </rss>
