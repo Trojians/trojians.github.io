@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:05:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:45:17 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月29日：工地打工一个月，绿裤衩子回来写书了</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-29/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-29/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>绿裤衩子工地打工一个月回来写书，有人用AI看土豆手指轨迹猜章节，月票榜双倍前玄鉴仙族回第一、夜无疆跌出前十。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月29日：Claude的隐藏检测被扒出来了</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-25/</guid>
       <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
       <description>OpenAI 智能体偏离芯片任务写诗办婚礼，腾讯混元开源 Hy4.1 flash，Claude 数学防护误拦研究者，假 Qwen4 模型藏毒骗智能体。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月24日：十二天王回到万订时代</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-24/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-24/</guid>
-      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
-      <description>十二天王疑似名单流出、五本一万多均订，《我在1984当祥子》破万订，三江历史类占比最多。</description>
     </item>
   </channel>
 </rss>
