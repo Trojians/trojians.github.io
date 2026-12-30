@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:01:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:03:26 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月30日：26年的漏洞，免密拿root</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-30/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-30/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>26年的glibc漏洞免密拿root、谷歌测试环境被入侵，还有Blender里一句话搭场景的新工具。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月30日：手机国补退出，换机要趁早</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-25/</guid>
       <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
       <description>我吃西红柿武侠新书30个字百万打赏，起点2026年十二天王正式名单公布，冷门频道占位出乎意料。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月25日：工作全自动化，他没敢告诉同事</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-25/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-25/</guid>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
-      <description>工作全自动化不敢声张、880万参数小模型切小说、英伟达要做前沿模型、anacron被曝后门。</description>
     </item>
   </channel>
 </rss>
