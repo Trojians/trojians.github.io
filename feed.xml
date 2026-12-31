@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:11:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:57:20 GMT</lastBuildDate>
+
+    <item>
+      <title>AI 早报 · 1月1日：Grok 5一夜涨25分，追到第一梯队</title>
+      <link>https://trojians.github.io/post/ai-zao-bao-01-01/</link>
+      <guid>https://trojians.github.io/post/ai-zao-bao-01-01/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Grok 5 开测涨 25 分追到第一梯队，Anthropic 挡住入侵尝试，中国人工智能法草案进入初审，阿里连发语音与图像模型。</description>
+    </item>
 
     <item>
       <title>书荒日报 · 12月31日：诡秘之主完结五年再进年榜前十</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/re-bang-ri-bao-12-27/</guid>
       <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
       <description>幽门螺杆菌致癌量居感染类第一、黑客借AI攻击银企直连、插混增程明年起交车船税，跨年晚会还进了电影院。</description>
-    </item>
-
-    <item>
-      <title>AI 早报 · 12月27日：Claude悄悄删了研究数据</title>
-      <link>https://trojians.github.io/post/ai-zao-bao-12-27/</link>
-      <guid>https://trojians.github.io/post/ai-zao-bao-12-27/</guid>
-      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Claude被指静默删除研究数据，中国企业反制Anthropic，蚂蚁开源560B模型，《科学》研究称AI问诊83%会被质疑说服，马斯克称3.6万亿参数模型20天训完。</description>
     </item>
   </channel>
 </rss>
