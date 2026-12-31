@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:01:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:01:51 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 12月31日：收Claude解封号跑蒸馏，一周一万二</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-31/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-31/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>收 Claude 解封号跑蒸馏的生意经、赛博磁带机 Taape、按秒计费游戏开服站，烧饼站长复盘被 AI 归零的 2026，Ladybird 登陆 Windows。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 12月31日：SU7对撞博主二审维持原判</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-26/</guid>
       <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
       <description>我吃西红柿武侠新书《沧星宗》元旦发书，十二天王均订最高四万左右，醋六香新书惹争议。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月26日：All in AI后，人成了传话筒</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-26/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-26/</guid>
-      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
-      <description>All in AI后人成了传话筒，Vidzer上架安卓，DeepSeek Harness塞进浏览器，Freenet熬到1.0。</description>
     </item>
   </channel>
 </rss>
