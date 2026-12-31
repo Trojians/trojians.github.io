@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:01:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:45:40 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 12月31日：诡秘之主完结五年再进年榜前十</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-31/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-31/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>《诡秘之主》完结五年再进起点年榜前十，傲无常与零点有雨新书都切了；番茄作者被工作室融梗抢流量，虾说推书带来十三本爆款爽文。</description>
+    </item>
 
     <item>
       <title>极客日报 · 12月31日：收Claude解封号跑蒸馏，一周一万二</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-27/</guid>
       <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
       <description>Claude被指静默删除研究数据，中国企业反制Anthropic，蚂蚁开源560B模型，《科学》研究称AI问诊83%会被质疑说服，马斯克称3.6万亿参数模型20天训完。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月26日：番茄武侠《沧星宗》元旦发书</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-26/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-26/</guid>
-      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
-      <description>我吃西红柿武侠新书《沧星宗》元旦发书，十二天王均订最高四万左右，醋六香新书惹争议。</description>
     </item>
   </channel>
 </rss>
