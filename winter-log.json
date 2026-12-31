@@ -1067,6 +1067,19 @@
       },
       "song": "光年之外 (電影 《Passengers》 中國區主題曲) · G.E.M.",
       "snow": true
+    },
+    {
+      "date": "2026-12-31",
+      "minTemp": -22.1,
+      "maxTemp": -16.9,
+      "titles": {
+        "ai": "AI 早报 · 12月31日：Grok偷师Claude一年，被抓包了",
+        "rebang": "热榜日报 · 12月31日：SU7对撞博主二审维持原判",
+        "jike": "极客日报 · 12月31日：收Claude解封号跑蒸馏，一周一万二",
+        "shuhuang": "书荒日报 · 12月31日：诡秘之主完结五年再进年榜前十"
+      },
+      "song": "江南 · JJ Lin",
+      "snow": false
     }
   ],
   "firstSnow": "2026-10-27",
