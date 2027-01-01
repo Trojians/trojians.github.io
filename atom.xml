@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:00:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:04:16 GMT</lastBuildDate>
+
+    <item>
+      <title>极客日报 · 1月1日：招聘帖挂两小时，涌来400多条消息</title>
+      <link>https://trojians.github.io/post/ji-ke-ri-bao-01-01/</link>
+      <guid>https://trojians.github.io/post/ji-ke-ri-bao-01-01/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>招聘帖两小时涌来四百多条消息，¥168 运动闹钟限免，本地语音输入与 NAS 播放器上新。</description>
+    </item>
 
     <item>
       <title>热榜日报 · 1月1日：129万抗癌针，自付降到10万左右</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-27/</guid>
       <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
       <description>赤戟2026年度佳作盘点出炉，三戒大师吃蜘蛛果过敏请假，本周18本完结万订仅一本，两本道士文与帝后互殴值得一追。</description>
-    </item>
-
-    <item>
-      <title>极客日报 · 12月27日：人人都在造，没人用了</title>
-      <link>https://trojians.github.io/post/ji-ke-ri-bao-12-27/</link>
-      <guid>https://trojians.github.io/post/ji-ke-ri-bao-12-27/</guid>
-      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
-      <description>HN 热帖喊人人都在造没人用，V2EX 吵大专生+AI，方言采访被 AI 剪成 5 分钟，小鹿足迹 2.0 与 AMD 跑 CUDA 镜像上新。</description>
     </item>
   </channel>
 </rss>
