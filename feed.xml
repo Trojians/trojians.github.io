@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:04:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:42:49 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 1月1日：沧星宗开更，拔剑完结</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-01-01/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-01-01/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>我吃西红柿武侠新书《沧星宗》元旦开更，流浪的蛤蟆《拔剑》完结，赤戟公布2026年度佳作榜。</description>
+    </item>
 
     <item>
       <title>极客日报 · 1月1日：招聘帖挂两小时，涌来400多条消息</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-28/</guid>
       <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
       <description>OpenAI称证完BSD猜想强形式，谷歌给Gemini上锁禁破加密，比亚迪300万辆车OTA城市领航，Mistral沙盒遭入侵。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月27日：赤戟年度盘点，三戒大师过敏</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-27/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-27/</guid>
-      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
-      <description>赤戟2026年度佳作盘点出炉，三戒大师吃蜘蛛果过敏请假，本周18本完结万订仅一本，两本道士文与帝后互殴值得一追。</description>
     </item>
   </channel>
 </rss>
