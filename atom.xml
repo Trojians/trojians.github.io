@@ -5,7 +5,15 @@
     <link>https://trojians.github.io/</link>
     <description>白雾的个人分享小站</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:01:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:42:30 GMT</lastBuildDate>
+
+    <item>
+      <title>书荒日报 · 1月2日：全年万订132本，创近年新低</title>
+      <link>https://trojians.github.io/post/shu-huang-ri-bao-01-02/</link>
+      <guid>https://trojians.github.io/post/shu-huang-ri-bao-01-02/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>2026年起点全年万订132本创近年新低，12月仅5本；新年首本万订是石章鱼完结老书《天降我才必有用》，月票年赛的最后一瓜也落了幕。</description>
+    </item>
 
     <item>
       <title>极客日报 · 1月2日：11062个宋体字拆成13万笔</title>
@@ -157,14 +165,6 @@
       <guid>https://trojians.github.io/post/ai-zao-bao-12-29/</guid>
       <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
       <description>中国AI法草案81条提请初审，Waymo获宾州无司机许可，MAGI-2开源，Codex手机做iOS应用，Claude隐藏检测被关停。</description>
-    </item>
-
-    <item>
-      <title>书荒日报 · 12月28日：月入十万的十二天王去工地了</title>
-      <link>https://trojians.github.io/post/shu-huang-ri-bao-12-28/</link>
-      <guid>https://trojians.github.io/post/shu-huang-ri-bao-12-28/</guid>
-      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
-      <description>月入十万的十二天王完结后去工地干活；2026年新晋百盟15部盘点，两本字数超千万。</description>
     </item>
   </channel>
 </rss>
