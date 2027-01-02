@@ -1093,6 +1093,19 @@
       },
       "song": "身騎白馬 · LaLa Hsu",
       "snow": false
+    },
+    {
+      "date": "2027-01-02",
+      "minTemp": null,
+      "maxTemp": null,
+      "titles": {
+        "ai": "AI 早报 · 1月2日：4个人60天，开源2.66万亿参数",
+        "rebang": "热榜日报 · 1月2日：美以夜袭伊朗，伊朗凌晨反击",
+        "jike": "极客日报 · 1月2日：11062个宋体字拆成13万笔",
+        "shuhuang": "书荒日报 · 1月2日：全年万订132本，创近年新低"
+      },
+      "song": "夜空中最亮的星 · 逃跑计划EscapePlan",
+      "snow": null
     }
   ],
   "firstSnow": "2026-10-27",
